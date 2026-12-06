@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 05:27+0000\n"
+"POT-Creation-Date: 2026-12-06 05:02+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -75,7 +75,7 @@ msgstr ""
 
 #: ../../felupe/docs/felupe/assembly.rst:18 ../../felupe/docs/felupe/dof.rst:6
 #: ../../felupe/docs/felupe/math.rst:8 ../../felupe/docs/felupe/mesh.rst:8
-#: ../../felupe/docs/felupe/region.rst:6
+#: ../../felupe/docs/felupe/region.rst:8
 msgid "**Core**"
 msgstr ""
 
@@ -228,9 +228,9 @@ msgstr ""
 #: ../../felupe/docs/felupe/dof.rst:34 ../../felupe/docs/felupe/element.rst:56
 #: ../../felupe/docs/felupe/field.rst:27 ../../felupe/docs/felupe/math.rst:66
 #: ../../felupe/docs/felupe/mechanics.rst:77
-#: ../../felupe/docs/felupe/mesh.rst:63
+#: ../../felupe/docs/felupe/mesh.rst:64
 #: ../../felupe/docs/felupe/quadrature.rst:32
-#: ../../felupe/docs/felupe/region.rst:39
+#: ../../felupe/docs/felupe/region.rst:42
 #: ../../felupe/docs/felupe/thermal.rst:28
 #: ../../felupe/docs/felupe/tools.rst:51 ../../felupe/docs/felupe/view.rst:35
 msgid "**Detailed API Reference**"
@@ -959,6 +959,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:29
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:34
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.concatenate:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.extrude:21
@@ -985,6 +987,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.modify_corners:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:21
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.write:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._tools.merge_duplicate_cells:15
@@ -992,6 +996,8 @@ msgstr ""
 #: of felupe.view._mesh_select_edge_points.select_edge_points:43
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.view._mesh_select_surface_points.select_surface_points:44
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
+#: of felupe.mesh._orient.NegativeVolumeError:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_animation_writer.pydocstring
 #: of felupe.plugins._animation_writer.AnimationWriterPlugin:27
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
@@ -1027,21 +1033,21 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:101
+#: of felupe.region._boundary.RegionBoundary:107
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary.astype:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._region.Region.copy:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._region.Region.reload:27
+#: of felupe.region._region.Region.reload:32
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:101
+#: of felupe.region._region.Region:108
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region.astype:14
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region.copy:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region.reload:27
+#: of felupe.region._region.Region.reload:32
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver:57
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_heat_flux.pydocstring
@@ -1597,15 +1603,17 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._interpolate.interpolate_line:23
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:40
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._read.read:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.concatenate:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:27
+#: of felupe.mesh._tools.expand:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.extrude:51
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:19
+#: of felupe.mesh._tools.fill_between:22
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -1615,7 +1623,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:22
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:25
+#: of felupe.mesh._tools.revolve:29
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:23
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -1693,6 +1701,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.modify_corners:23
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:27
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.revolve:17
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.rotate:16
@@ -1710,6 +1720,8 @@ msgstr ""
 #: of felupe.view._mesh_select_edge_points.select_edge_points:59
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.view._mesh_select_surface_points.select_surface_points:65
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
+#: of felupe.mesh._orient.NegativeVolumeError:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_animation_writer.pydocstring
 #: of felupe.plugins._animation_writer.AnimationWriterPlugin:33
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_characteristic_curve.pydocstring
@@ -1737,13 +1749,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:123
+#: of felupe.region._boundary.RegionBoundary:129
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._region.Region.reload:34
+#: of felupe.region._region.Region.reload:39
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:118
+#: of felupe.region._region.Region:125
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region.reload:34
+#: of felupe.region._region.Region.reload:39
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionBiQuadraticQuad:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
@@ -2843,11 +2855,9 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/dof/_boundary.pydocstring
 #: of felupe.dof._boundary.Boundary:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:42
+#: of felupe.region._boundary.RegionBoundary:48
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:51
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:60
+#: of felupe.region._boundary.RegionBoundary:57
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:66
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
@@ -2855,21 +2865,23 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:78
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:90
+#: of felupe.region._boundary.RegionBoundary:84
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:98
+#: of felupe.region._boundary.RegionBoundary:96
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
+#: of felupe.region._boundary.RegionBoundary:104
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:49
+#: of felupe.region._region.Region:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:58
+#: of felupe.region._region.Region:65
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:67
+#: of felupe.region._region.Region:74
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:73
+#: of felupe.region._region.Region:80
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:81
+#: of felupe.region._region.Region:88
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:89
+#: of felupe.region._region.Region:96
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/view/_field.pydocstring
 #: of felupe.view._field.ViewField:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/view/_field.pydocstring
@@ -3630,7 +3642,7 @@ msgid ""
 "and the updated vector of state variables."
 msgstr ""
 
-#: ../../felupe/docs/felupe/view.rst:0
+#: ../../felupe/docs/felupe/mesh.rst:0 ../../felupe/docs/felupe/view.rst:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/constitution/_base.pydocstring
 #: of felupe.constitution._base.ConstitutiveMaterial.view:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/constitution/_mixed.pydocstring
@@ -16155,7 +16167,7 @@ msgstr ""
 #: of
 #: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible.revolve:3
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:10
+#: of felupe.mesh._tools.revolve:14
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.revolve:3
 msgid ""
@@ -16172,7 +16184,7 @@ msgstr ""
 #: of
 #: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible.revolve:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:13
+#: of felupe.mesh._tools.revolve:17
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.revolve:6
 msgid "Revolution angle in degree (default is 180)."
@@ -26110,9 +26122,9 @@ msgstr ""
 
 #: ../../felupe/docs/felupe/mesh.rst:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:23
+#: of felupe.region._boundary.RegionBoundary:29
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:30
+#: of felupe.region._region.Region:37
 msgid "Mesh"
 msgstr ""
 
@@ -26283,7 +26295,7 @@ msgid ""
 "``a`` and ``b``."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.expand <felupe.mesh.expand>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, n\\, ...\\]\\)"
@@ -26291,11 +26303,11 @@ msgstr ""
 ":py:obj:`mesh.expand <felupe.mesh.expand>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, n\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.expand:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:49
+#: of felupe.mesh._tools.expand:52
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.extrude:110
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -26307,7 +26319,7 @@ msgid ""
 "3d-Hexahedron Mesh."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.translate <felupe.mesh.translate>`\\ \\(points\\, cells\\, "
 "cell\\_type\\, ...\\)"
@@ -26315,7 +26327,7 @@ msgstr ""
 ":py:obj:`mesh.translate <felupe.mesh.translate>`\\ \\(points\\, cells\\, "
 "cell\\_type\\, ...\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.translate:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26327,7 +26339,7 @@ msgstr ""
 msgid "Translate (move) a Mesh along a given axis."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.rotate <felupe.mesh.rotate>`\\ \\(points\\, cells\\, "
 "cell\\_type\\, ...\\[\\, ...\\]\\)"
@@ -26335,7 +26347,7 @@ msgstr ""
 ":py:obj:`mesh.rotate <felupe.mesh.rotate>`\\ \\(points\\, cells\\, "
 "cell\\_type\\, ...\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26347,7 +26359,7 @@ msgstr ""
 msgid "Rotate a Mesh."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.revolve <felupe.mesh.revolve>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, n\\, ...\\]\\)"
@@ -26355,7 +26367,7 @@ msgstr ""
 ":py:obj:`mesh.revolve <felupe.mesh.revolve>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, n\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.revolve:1
 msgid ""
@@ -26363,7 +26375,7 @@ msgid ""
 "3d-Hexahedron Mesh."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.sweep <felupe.mesh.sweep>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, decimals\\]\\)"
@@ -26371,7 +26383,7 @@ msgstr ""
 ":py:obj:`mesh.sweep <felupe.mesh.sweep>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, decimals\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.merge_duplicate_points:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -26379,7 +26391,7 @@ msgstr ""
 msgid "Merge duplicate points and update cells of a Mesh."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.mirror <felupe.mesh.mirror>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
@@ -26387,7 +26399,7 @@ msgstr ""
 ":py:obj:`mesh.mirror <felupe.mesh.mirror>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26401,7 +26413,7 @@ msgid ""
 "`tetra`, `quad` and `hexahedron` cell types."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.merge_duplicate_points <felupe.mesh.merge_duplicate_points>`\\"
 " \\(points\\, cells\\, ...\\)"
@@ -26409,7 +26421,7 @@ msgstr ""
 ":py:obj:`mesh.merge_duplicate_points <felupe.mesh.merge_duplicate_points>`\\"
 " \\(points\\, cells\\, ...\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.merge_duplicate_cells <felupe.mesh.merge_duplicate_cells>`\\ "
 "\\(points\\, cells\\, ...\\)"
@@ -26417,7 +26429,7 @@ msgstr ""
 ":py:obj:`mesh.merge_duplicate_cells <felupe.mesh.merge_duplicate_cells>`\\ "
 "\\(points\\, cells\\, ...\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.merge_duplicate_cells:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26429,17 +26441,17 @@ msgstr ""
 msgid "Merge duplicate cells of a Mesh."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ":py:obj:`mesh.concatenate <felupe.mesh.concatenate>`\\ \\(meshes\\)"
 msgstr ":py:obj:`mesh.concatenate <felupe.mesh.concatenate>`\\ \\(meshes\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.concatenate:1
 msgid "Join a sequence of meshes with identical cell types."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.runouts <felupe.mesh.runouts>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
@@ -26447,7 +26459,7 @@ msgstr ""
 ":py:obj:`mesh.runouts <felupe.mesh.runouts>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.runouts:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26459,7 +26471,7 @@ msgstr ""
 msgid "Add simple rubber-runouts for realistic rubber-metal structures."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.triangulate <felupe.mesh.triangulate>`\\ \\(points\\, cells\\,"
 " cell\\_type\\[\\, ...\\]\\)"
@@ -26467,7 +26479,7 @@ msgstr ""
 ":py:obj:`mesh.triangulate <felupe.mesh.triangulate>`\\ \\(points\\, cells\\,"
 " cell\\_type\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.triangulate:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26479,7 +26491,7 @@ msgstr ""
 msgid "Triangulate a quad or a hex mesh."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.convert <felupe.mesh.convert>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
@@ -26487,11 +26499,11 @@ msgstr ""
 ":py:obj:`mesh.convert <felupe.mesh.convert>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid "Convert a mesh to a given order."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.collect_edges <felupe.mesh.collect_edges>`\\ \\(points\\, "
 "cells\\, cell\\_type\\)"
@@ -26499,7 +26511,7 @@ msgstr ""
 ":py:obj:`mesh.collect_edges <felupe.mesh.collect_edges>`\\ \\(points\\, "
 "cells\\, cell\\_type\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.collect_edges:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -26509,7 +26521,7 @@ msgid ""
 " the additional cells array."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.collect_faces <felupe.mesh.collect_faces>`\\ \\(points\\, "
 "cells\\, cell\\_type\\)"
@@ -26517,7 +26529,7 @@ msgstr ""
 ":py:obj:`mesh.collect_faces <felupe.mesh.collect_faces>`\\ \\(points\\, "
 "cells\\, cell\\_type\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.collect_faces:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -26527,7 +26539,7 @@ msgid ""
 " the additional cells array."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.collect_volumes <felupe.mesh.collect_volumes>`\\ \\(points\\, "
 "cells\\, cell\\_type\\)"
@@ -26535,7 +26547,7 @@ msgstr ""
 ":py:obj:`mesh.collect_volumes <felupe.mesh.collect_volumes>`\\ \\(points\\, "
 "cells\\, cell\\_type\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.collect_volumes:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -26545,7 +26557,7 @@ msgid ""
 "the additional cells array."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.add_midpoints_edges <felupe.mesh.add_midpoints_edges>`\\ "
 "\\(points\\, cells\\, ...\\)"
@@ -26553,7 +26565,7 @@ msgstr ""
 ":py:obj:`mesh.add_midpoints_edges <felupe.mesh.add_midpoints_edges>`\\ "
 "\\(points\\, cells\\, ...\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.add_midpoints_edges:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26575,7 +26587,7 @@ msgid ""
 "accordingly."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.add_midpoints_faces <felupe.mesh.add_midpoints_faces>`\\ "
 "\\(points\\, cells\\, ...\\)"
@@ -26583,7 +26595,7 @@ msgstr ""
 ":py:obj:`mesh.add_midpoints_faces <felupe.mesh.add_midpoints_faces>`\\ "
 "\\(points\\, cells\\, ...\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.add_midpoints_faces:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26605,7 +26617,7 @@ msgid ""
 "accordingly."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.add_midpoints_volumes <felupe.mesh.add_midpoints_volumes>`\\ "
 "\\(points\\, cells\\, ...\\)"
@@ -26613,7 +26625,7 @@ msgstr ""
 ":py:obj:`mesh.add_midpoints_volumes <felupe.mesh.add_midpoints_volumes>`\\ "
 "\\(points\\, cells\\, ...\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.add_midpoints_volumes:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26635,13 +26647,13 @@ msgid ""
 "accordingly."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.subdivide <felupe.mesh.subdivide>`\\ \\(points\\, cells\\, "
 "cell\\_type\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.subdivide:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26653,7 +26665,7 @@ msgstr ""
 msgid "Subdivide cells by adding midpoints on edges, faces and volumes."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.flip <felupe.mesh.flip>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, mask\\]\\)"
@@ -26661,21 +26673,47 @@ msgstr ""
 ":py:obj:`mesh.flip <felupe.mesh.flip>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, mask\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:80
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.flip:62
+#: of felupe.mesh._tools.flip:63
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.flip:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
-#: of felupe.mesh._mesh.Mesh.flip:55
+#: of felupe.mesh._mesh.Mesh.flip:56
 msgid ""
 "Ensure positive cell volumes for `tria`, `tetra`, `quad` and `hexahedron` "
 "cell types."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
+msgid ""
+":py:obj:`mesh.orient_cells <felupe.mesh.orient_cells>`\\ \\(mesh\\[\\, "
+"return\\_mask\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:77
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._tools.flip:66
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.flip:59
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:45
+msgid ""
+"Return a mesh with reordered points of the reversed cells to ensure positive"
+" cell volumes."
+msgstr ""
+
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.fill_between <felupe.mesh.fill_between>`\\ \\(mesh\\, "
 "other\\_mesh\\[\\, n\\]\\)"
@@ -26683,11 +26721,11 @@ msgstr ""
 ":py:obj:`mesh.fill_between <felupe.mesh.fill_between>`\\ \\(mesh\\, "
 "other\\_mesh\\[\\, n\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.extrude:113
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:36
+#: of felupe.mesh._tools.fill_between:39
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.fill_between:34
 msgid ""
@@ -26696,13 +26734,13 @@ msgid ""
 "expansion."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.extrude <felupe.mesh.extrude>`\\ \\(mesh\\, path\\[\\, "
 "other\\_mesh\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.extrude:107
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -26712,7 +26750,7 @@ msgid ""
 "given path."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.dual <felupe.mesh.dual>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
@@ -26720,7 +26758,7 @@ msgstr ""
 ":py:obj:`mesh.dual <felupe.mesh.dual>`\\ \\(points\\, cells\\, "
 "cell\\_type\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26734,11 +26772,11 @@ msgstr ""
 msgid "Create a new dual mesh with given points per cell."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ":py:obj:`mesh.stack <felupe.mesh.stack>`\\ \\(meshes\\)"
 msgstr ":py:obj:`mesh.stack <felupe.mesh.stack>`\\ \\(meshes\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.stack:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_container.pydocstring
@@ -26747,11 +26785,11 @@ msgid ""
 "Stack cell-blocks from meshes with identical points-array and cell-types."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ":py:obj:`mesh.read <felupe.mesh.read>`\\ \\(filename\\[\\, file\\_format\\, ...\\]\\)"
 msgstr ":py:obj:`mesh.read <felupe.mesh.read>`\\ \\(filename\\[\\, file\\_format\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._read.read:1
 msgid ""
@@ -26759,13 +26797,13 @@ msgid ""
 ":class:`~felupe.MeshContainer`."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ""
 ":py:obj:`mesh.interpolate_line <felupe.mesh.interpolate_line>`\\ \\(mesh\\, "
 "xi\\[\\, axis\\, ...\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._interpolate.interpolate_line:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -26775,11 +26813,11 @@ msgid ""
 "interpolation points on a given axis."
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 msgid ":py:obj:`mesh.cell_types <felupe.mesh.cell_types>`\\ \\(\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/mesh.rst:62:<autosummary>:1
+#: ../../felupe/docs/felupe/mesh.rst:63:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.cell_types:1
 msgid ""
@@ -27368,16 +27406,16 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:17
+#: of felupe.mesh._tools.expand:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.expand:11
 msgid "Axis of expansion (default is -1)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:19
+#: of felupe.mesh._tools.expand:22
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:17
+#: of felupe.mesh._tools.revolve:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.expand:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -27393,7 +27431,7 @@ msgid "The expanded mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:28
+#: of felupe.mesh._tools.expand:31
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.expand:21
 msgid "Expand a rectangle to a cube."
@@ -27468,8 +27506,6 @@ msgstr ""
 msgid ":py:obj:`felupe.mesh.extrude`"
 msgstr ""
 
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.fill_between:1
 msgid ""
@@ -27480,14 +27516,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:8
+#: of felupe.mesh._tools.fill_between:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.fill_between:6
 msgid "The other line- or quad-mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:10
+#: of felupe.mesh._tools.fill_between:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.fill_between:8
 msgid ""
@@ -27524,42 +27560,54 @@ msgstr ""
 #: of felupe.mesh._mesh.Mesh.flip:13
 msgid ""
 "A quad mesh with negative cell volumes occurs if one coordinate axis is "
-"multiplied by -1. The error pops up if a region is created with this mesh."
+"multiplied by -1. A region raises a :class:`~felupe.NegativeVolumeError` "
+"with this mesh, unless the check is disabled by ``check_volumes=False``."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.flip:30
+#: of felupe.mesh._tools.flip:31
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
-#: of felupe.mesh._mesh.Mesh.flip:23
+#: of felupe.mesh._mesh.Mesh.flip:24
 msgid ""
 "The sum of the differential volumes :math:`V = \\sum_c \\sum_q dV_{qc}` is "
 "evaluated to -1.0."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.flip:36
+#: of felupe.mesh._tools.flip:37
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
-#: of felupe.mesh._mesh.Mesh.flip:29
+#: of felupe.mesh._mesh.Mesh.flip:30
 msgid "Let's try to fix the mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.flip:44
+#: of felupe.mesh._tools.flip:45
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
-#: of felupe.mesh._mesh.Mesh.flip:37
+#: of felupe.mesh._mesh.Mesh.flip:38
 msgid "The cells array is rearranged to ensure positive cell volumes."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.flip:53
+#: of felupe.mesh._orient.orient_cells:68
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._tools.flip:54
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
-#: of felupe.mesh._mesh.Mesh.flip:46
+#: of felupe.mesh._mesh.Mesh.flip:47
 msgid "A region now correctly evaluates the total volume of the mesh to 1.0."
 msgstr ""
 
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:79
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
-#: of felupe.mesh._mesh.Mesh.flip:54
+#: of felupe.mesh._mesh.Mesh.flip:55
 msgid ":py:obj:`felupe.mesh.flip`"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:76
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.flip:58
+msgid ":py:obj:`felupe.Mesh.orient_cells`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -27692,7 +27740,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:3
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:4
+#: of felupe.mesh._tools.expand:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27702,7 +27750,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:4
+#: of felupe.mesh._tools.revolve:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:3
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27729,7 +27777,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:6
+#: of felupe.mesh._tools.expand:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:6
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27739,7 +27787,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:6
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:6
+#: of felupe.mesh._tools.revolve:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27764,7 +27812,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:8
+#: of felupe.mesh._tools.expand:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27774,7 +27822,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:8
+#: of felupe.mesh._tools.revolve:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27827,7 +27875,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:26
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:24
+#: of felupe.mesh._tools.expand:27
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:16
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -27837,7 +27885,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:22
+#: of felupe.mesh._tools.revolve:26
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -28108,12 +28156,79 @@ msgid "Delete the cell attached to the corner point."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:4
+msgid ""
+"The cells are classified by the sign of the determinant of the geometric "
+"gradient :math:`\\det(\\partial \\boldsymbol{X} / \\partial "
+"\\boldsymbol{r})` at the quadrature points of the default quadrature of the "
+"cell type. A cell with negative volumes at all of its quadrature points is "
+"reversed, and its points are reordered by the reflection of its reference "
+"element. A cell with negative or zero volumes only at some of its quadrature"
+" points (or with zero volumes) is distorted or degenerated. A reflection "
+"doesn't fix it and a :class:`~felupe.NegativeVolumeError` is raised."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:24
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:13
+msgid "A flag to return the mask of the reordered cells (default is False)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:16
+msgid ""
+"* *Mesh* -- A copy of the mesh with reordered points of the reversed cells. "
+"The points   and the order of the cells are not changed. * *ndarray of bool,"
+" optional* -- The mask of the reordered cells, only returned if "
+"``return_mask=True``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:16
+msgid ""
+"*Mesh* -- A copy of the mesh with reordered points of the reversed cells. "
+"The points and the order of the cells are not changed."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:29
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:18
+msgid ""
+"*ndarray of bool, optional* -- The mask of the reordered cells, only "
+"returned if ``return_mask=True``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:36
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:23
+msgid ""
+"A region, which was created before with the mesh, must be created again or "
+"reloaded with the oriented mesh, e.g. by ``region.reload(mesh)``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:28
+msgid ""
+"Some mesh generators order the points of tetrahedrons the other way round."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._tools.flip:65
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
+#: of felupe.mesh._mesh.Mesh.orient_cells:44
+msgid ":py:obj:`felupe.mesh.orient_cells`"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.plot:1
 msgid "Plot the mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:46
+#: of felupe.mesh._tools.revolve:50
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.revolve:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
@@ -28122,7 +28237,7 @@ msgid "Revolve a 2d-Quad to a 3d-Hexahedron Mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:15
+#: of felupe.mesh._tools.revolve:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.revolve:8
 msgid "Revolution axis (default is 0)."
@@ -28134,7 +28249,7 @@ msgid "The revolved mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:26
+#: of felupe.mesh._tools.revolve:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._mesh.Mesh.revolve:18
 msgid "Revolve a cylinder from a rectangle."
@@ -28605,9 +28720,9 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_mesh.pydocstring
 #: of felupe.mesh._discrete_geometry.DiscreteGeometry.update:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._region.Region.reload:52
+#: of felupe.region._region.Region.reload:57
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region.reload:52
+#: of felupe.region._region.Region.reload:57
 msgid ""
 "Update the mesh with given points and cells arrays inplace. Optionally, a "
 "callback is evaluated."
@@ -29062,7 +29177,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.subdivide:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:22
+#: of felupe.mesh._tools.expand:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:17
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -29088,13 +29203,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._dual.dual:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:22
+#: of felupe.mesh._tools.expand:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.merge_duplicate_points:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.mirror:17
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:20
+#: of felupe.mesh._tools.revolve:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.rotate:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -29115,7 +29230,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._convert.subdivide:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:23
+#: of felupe.mesh._tools.expand:26
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.flip:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -29195,7 +29310,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.merge_duplicate_points:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:20
+#: of felupe.mesh._tools.revolve:24
 msgid ""
 "* **points** (*ndarray*) -- Modified point coordinates. * **cells** (*list "
 "or ndarray*) -- Modified point-connectivity of cells. * **cell_type** (*str "
@@ -29207,19 +29322,27 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.merge_duplicate_points:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:21
+#: of felupe.mesh._tools.revolve:25
 msgid "**cells** (*list or ndarray*) -- Modified point-connectivity of cells."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:10
+#: of felupe.mesh._tools.expand:4
+msgid ""
+"If the volumes of all expanded cells are negative, e.g. for an expansion in "
+"negative direction, the expand direction of the cells is reversed to ensure "
+"positive volumes."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._tools.expand:13
 msgid ""
 "Number of n-point repetitions or (n-1)-cell repetitions, default is 11. Must"
 " be greater or equal 0."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:13
+#: of felupe.mesh._tools.expand:16
 msgid ""
 "Total expansion as float (edge length in expand direction is ``z / (n - "
 "1)``), default is 1. Optionally, if an array is passed these entries are "
@@ -29227,7 +29350,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.expand:48
+#: of felupe.mesh._tools.expand:51
 msgid ":py:obj:`felupe.Mesh.expand`"
 msgstr ""
 
@@ -29309,17 +29432,29 @@ msgid ":py:obj:`felupe.mesh.interpolate_line`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:6
+#: of felupe.mesh._tools.fill_between:1
+msgid ""
+"Fill a 2d-Quad Mesh between two 1d-Line Meshes, embedded in 2d-space, or a "
+"3d-Hexahedron Mesh between two 2d-Quad Meshes, embedded in 3d-space, by "
+"expansion. Line-meshes embedded in 3d-space give a quad-mesh embedded in "
+"3d-space. Both meshes must have equal number of points and cells. The cells-"
+"array is taken from the first mesh. If the volumes of all cells are "
+"negative, e.g. if the other mesh is below the mesh, the fill direction of "
+"the cells is reversed to ensure positive volumes."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._tools.fill_between:9
 msgid "The base line- or quad-mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:15
+#: of felupe.mesh._tools.fill_between:18
 msgid "**mesh** -- The expanded mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.fill_between:35
+#: of felupe.mesh._tools.fill_between:38
 msgid ":py:obj:`felupe.Mesh.fill_between`"
 msgstr ""
 
@@ -29332,7 +29467,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.flip:61
+#: of felupe.mesh._tools.flip:62
 msgid ":py:obj:`felupe.Mesh.flip`"
 msgstr ""
 
@@ -29376,6 +29511,74 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:4
+msgid ""
+"The cells are classified by the sign of the determinant of the geometric "
+"gradient :math:`\\det(\\partial \\boldsymbol{X} / \\partial "
+"\\boldsymbol{r})` at the quadrature points of the default quadrature of the "
+"cell type. A cell with negative volumes at all of its quadrature points is "
+"reversed, and its points are reordered by the reflection of its reference "
+"element. For a simplex, the first two coordinates of the reference element "
+"are swapped, else the first coordinate is negated. This includes the mid-"
+"edge, mid-face and mid-volume points of the quadratic cells. A cell with "
+"negative or zero volumes only at some of its quadrature points (or with zero"
+" volumes) is distorted or degenerated. A reflection doesn't fix it and a "
+":class:`~felupe.NegativeVolumeError` is raised."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:15
+msgid ""
+"A mesh with the cell types `triangle`, `triangle6`, `quad`, `quad8` and "
+"`quad9` (in 2d-space), `tetra`, `tetra10`, `hexahedron`, `hexahedron20` and "
+"`hexahedron27` (in 3d-space) or the MINI-cells `triangle4` and `tetra5` "
+"(also `triangle` with four and `tetra` with five points per cell). The "
+"element and the default quadrature of a cell type are taken from the "
+"template of the region, e.g. :class:`~felupe.RegionHexahedron`. The bubble-"
+"points of the MINI-cells are not changed by a reflection, i.e. a mesh may "
+"also be oriented before the bubble-points are added."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:27
+msgid ""
+"* *felupe.Mesh* -- A copy of the mesh with reordered points of the reversed "
+"cells. The points and   the order of the cells are not changed. * *ndarray "
+"of bool, optional* -- The mask of the reordered cells, only returned if "
+"``return_mask=True``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:27
+msgid ""
+"*felupe.Mesh* -- A copy of the mesh with reordered points of the reversed "
+"cells. The points and the order of the cells are not changed."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:31
+msgid ""
+"If cells are distorted or degenerated, i.e. their volumes are negative or "
+"zero     only at some of their quadrature points, or zero. This also happens"
+" if the     points of the cells are ordered in another convention than the "
+"one of the cell     type."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:41
+msgid ""
+"A quad mesh with negative cell volumes occurs if one coordinate axis is "
+"multiplied by -1. A region raises an error with this mesh."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._orient.orient_cells:55
+msgid ""
+"The points of the reversed cells are reordered, the points of the mesh are "
+"not changed."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._read.read:4
 msgid "The filename of the mesh file."
 msgstr ""
@@ -29415,7 +29618,15 @@ msgid "Reads an unstructured mesh with added data."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
-#: of felupe.mesh._tools.revolve:45
+#: of felupe.mesh._tools.revolve:4
+msgid ""
+"If the volumes of all revolved cells are negative, e.g. for a revolution in "
+"negative direction, the revolve direction of the cells is reversed to ensure"
+" positive volumes."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
+#: of felupe.mesh._tools.revolve:49
 msgid ":py:obj:`felupe.Mesh.revolve`"
 msgstr ""
 
@@ -29833,13 +30044,22 @@ msgid ""
 "quadrature rules."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:14:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:6
+msgid ""
+"The cell type, the element and the default quadrature of a template-region "
+"are given by its class attributes ``cell_type``, ``Element`` and "
+"``Quadrature``, e.g. ``RegionHexahedron.Element()`` and "
+"``RegionHexahedron.Quadrature()``. These are also available without a "
+"region. The default quadrature is used if ``quadrature=None``."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:17:<autosummary>:1
 msgid ""
 ":py:obj:`Region <felupe.Region>`\\ \\(mesh\\, element\\, quadrature\\[\\, "
 "grad\\, ...\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:14:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:17:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region:1
 msgid ""
@@ -29847,7 +30067,7 @@ msgid ""
 "integration scheme (quadrature rule)."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:14:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:17:<autosummary>:1
 msgid ""
 ":py:obj:`RegionBoundary <felupe.RegionBoundary>`\\ \\(mesh\\, element\\, "
 "quadrature\\[\\, ...\\]\\)"
@@ -29855,7 +30075,7 @@ msgstr ""
 ":py:obj:`RegionBoundary <felupe.RegionBoundary>`\\ \\(mesh\\, element\\, "
 "quadrature\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:14:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:17:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
@@ -29867,15 +30087,25 @@ msgid ""
 "numeric integration scheme (quadrature rule)."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:15
+#: ../../felupe/docs/felupe/region.rst:17:<autosummary>:1
+msgid ":py:obj:`NegativeVolumeError <felupe.NegativeVolumeError>`"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:17:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
+#: of felupe.mesh._orient.NegativeVolumeError:1
+msgid "An error which is raised if cells have negative or zero volumes."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:18
 msgid "**Templates**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ":py:obj:`RegionQuad <felupe.RegionQuad>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 msgstr ":py:obj:`RegionQuad <felupe.RegionQuad>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuad:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
@@ -29883,7 +30113,7 @@ msgstr ":py:obj:`RegionQuad <felupe.RegionQuad>`\\ \\(mesh\\[\\, quadrature\\, g
 msgid "A region with a quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionHexahedron <felupe.RegionHexahedron>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -29891,13 +30121,13 @@ msgstr ""
 ":py:obj:`RegionHexahedron <felupe.RegionHexahedron>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionHexahedron:1
 msgid "A region with a hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTriangle <felupe.RegionTriangle>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -29905,23 +30135,23 @@ msgstr ""
 ":py:obj:`RegionTriangle <felupe.RegionTriangle>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangle:1
 msgid "A region with a triangle element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ":py:obj:`RegionTetra <felupe.RegionTetra>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 msgstr ":py:obj:`RegionTetra <felupe.RegionTetra>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTetra:1
 msgid "A region with a tetra element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionConstantQuad <felupe.RegionConstantQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -29929,13 +30159,13 @@ msgstr ""
 ":py:obj:`RegionConstantQuad <felupe.RegionConstantQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionConstantQuad:1
 msgid "A region with a constant quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionConstantHexahedron <felupe.RegionConstantHexahedron>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
@@ -29943,13 +30173,13 @@ msgstr ""
 ":py:obj:`RegionConstantHexahedron <felupe.RegionConstantHexahedron>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionConstantHexahedron:1
 msgid "A region with a constant hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticQuad <felupe.RegionQuadraticQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -29957,13 +30187,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticQuad <felupe.RegionQuadraticQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticQuad:1
 msgid "A region with a (serendipity) quadratic quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticHexahedron <felupe.RegionQuadraticHexahedron>`\\ "
 "\\(mesh\\[\\, ...\\]\\)"
@@ -29971,13 +30201,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticHexahedron <felupe.RegionQuadraticHexahedron>`\\ "
 "\\(mesh\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticHexahedron:1
 msgid "A region with a (serendipity) quadratic hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticTriangle <felupe.RegionQuadraticTriangle>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
@@ -29985,13 +30215,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticTriangle <felupe.RegionQuadraticTriangle>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTriangle:1
 msgid "A region with a quadratic triangle element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticTetra <felupe.RegionQuadraticTetra>`\\ \\(mesh\\[\\,"
 " quadrature\\, grad\\]\\)"
@@ -29999,13 +30229,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticTetra <felupe.RegionQuadraticTetra>`\\ \\(mesh\\[\\,"
 " quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTetra:1
 msgid "A region with a quadratic tetra element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionBiQuadraticQuad <felupe.RegionBiQuadraticQuad>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
@@ -30013,13 +30243,13 @@ msgstr ""
 ":py:obj:`RegionBiQuadraticQuad <felupe.RegionBiQuadraticQuad>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionBiQuadraticQuad:1
 msgid "A region with a bi-quadratic (Lagrange) quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTriQuadraticHexahedron "
 "<felupe.RegionTriQuadraticHexahedron>`\\ \\(mesh\\[\\, ...\\]\\)"
@@ -30027,13 +30257,13 @@ msgstr ""
 ":py:obj:`RegionTriQuadraticHexahedron "
 "<felupe.RegionTriQuadraticHexahedron>`\\ \\(mesh\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriQuadraticHexahedron:1
 msgid "A region with a tri-quadratic (Lagrange) hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTriangleMINI <felupe.RegionTriangleMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
@@ -30041,13 +30271,13 @@ msgstr ""
 ":py:obj:`RegionTriangleMINI <felupe.RegionTriangleMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangleMINI:1
 msgid "A region with a triangle-MINI element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTetraMINI <felupe.RegionTetraMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
@@ -30055,13 +30285,13 @@ msgstr ""
 ":py:obj:`RegionTetraMINI <felupe.RegionTetraMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTetraMINI:1
 msgid "A region with a tetra-MINI element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionLagrange <felupe.RegionLagrange>`\\ \\(mesh\\, order\\, "
 "dim\\[\\, ...\\]\\)"
@@ -30069,13 +30299,13 @@ msgstr ""
 ":py:obj:`RegionLagrange <felupe.RegionLagrange>`\\ \\(mesh\\, order\\, "
 "dim\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionLagrange:1
 msgid "A region with an arbitrary order Lagrange element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadBoundary <felupe.RegionQuadBoundary>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
@@ -30083,7 +30313,7 @@ msgstr ""
 ":py:obj:`RegionQuadBoundary <felupe.RegionQuadBoundary>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionHexahedronBoundary <felupe.RegionHexahedronBoundary>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
@@ -30091,29 +30321,29 @@ msgstr ""
 ":py:obj:`RegionHexahedronBoundary <felupe.RegionHexahedronBoundary>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionHexahedronBoundary:1
 msgid "A boundary region with a hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ""
 ":py:obj:`RegionVertex <felupe.RegionVertex>`\\ \\(mesh\\[\\, quadrature\\, "
 "grad\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionVertex:1
 msgid "A region with a vertex element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 msgid ":py:obj:`RegionTruss <felupe.RegionTruss>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:38:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTruss:1
 msgid "A region with a truss element."
@@ -30122,33 +30352,33 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:21
+#: of felupe.region._boundary.RegionBoundary:27
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:28
+#: of felupe.region._region.Region:35
 msgid "A mesh with points and cells."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:6
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:27
+#: of felupe.region._boundary.RegionBoundary:33
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region:6
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:34
+#: of felupe.region._region.Region:41
 msgid "The finite element formulation to be applied on the cells."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:33
+#: of felupe.region._boundary.RegionBoundary:39
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:40
+#: of felupe.region._region.Region:47
 msgid ""
 "An element-compatible numeric integration scheme with points and weights."
 msgstr ""
@@ -30180,33 +30410,45 @@ msgid ""
 "Default is False."
 msgstr ""
 
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:29
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:36
-msgid "Finite element"
+#: of felupe.region._region.Region:25
+msgid ""
+"A flag to check the volumes of the cells at the quadrature points (default "
+"is True). If True and the gradient is evaluated, a "
+":class:`~felupe.NegativeVolumeError` is raised if the determinant of the "
+"geometric gradient :math:`\\det(\\partial \\boldsymbol{X} / \\partial "
+"\\boldsymbol{r})` is negative or zero at a quadrature point of a cell. "
+"Reversed cells are fixed by :meth:`Mesh.orient_cells() "
+"<felupe.Mesh.orient_cells>`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:35
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:42
+#: of felupe.region._region.Region:43
+msgid "Finite element"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
+#: of felupe.region._boundary.RegionBoundary:41
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
+#: of felupe.region._region.Region:49
 msgid "Quadrature scheme"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:39
+#: of felupe.region._boundary.RegionBoundary:45
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:46
+#: of felupe.region._region.Region:53
 msgid ""
 "Element shape function array ``h_aq`` of shape function ``a`` evaluated at "
 "quadrature point ``q``."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:46
+#: of felupe.region._boundary.RegionBoundary:52
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:53
+#: of felupe.region._region.Region:60
 msgid ""
 "Partial derivative of element shape function array ``dhdr_aJq`` with shape "
 "function ``a`` w.r.t. natural element coordinate ``J`` evaluated at "
@@ -30215,9 +30457,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:55
+#: of felupe.region._boundary.RegionBoundary:61
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:62
+#: of felupe.region._region.Region:69
 msgid ""
 "Geometric gradient ``dXdr_IJqc`` as partial derivative of undeformed "
 "coordinate ``I`` w.r.t. natural element coordinate ``J`` evaluated at "
@@ -30226,14 +30468,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:64
+#: of felupe.region._boundary.RegionBoundary:70
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:71
+#: of felupe.region._region.Region:78
 msgid "Inverse of dXdr."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:77
+#: of felupe.region._region.Region:84
 msgid ""
 "Numeric *differential volume element* as product of determinant of geometric"
 " gradient  ``dV_qc = det(dXdr)_qc w_q`` and quadrature weight ``w_q``, "
@@ -30241,9 +30483,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:94
+#: of felupe.region._boundary.RegionBoundary:100
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:85
+#: of felupe.region._region.Region:92
 msgid ""
 "Partial derivative of element shape functions ``dhdX_aJqc`` of shape "
 "function ``a`` w.r.t. undeformed coordinate ``J`` evaluated at quadrature "
@@ -30251,7 +30493,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:93
+#: of felupe.region._region.Region:100
 msgid ""
 "The data type of the arrays of the region, which is set by "
 ":meth:`~felupe.Region.astype`. The arrays are casted to this data type after"
@@ -30260,14 +30502,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:98
+#: of felupe.region._region.Region:105
 msgid "numpy.dtype or None"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:102
+#: of felupe.region._boundary.RegionBoundary:108
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:102
+#: of felupe.region._region.Region:109
 msgid ""
 "The gradients of the element shape functions w.r.t the undeformed "
 "coordinates are evaluated at all integration points of each cell in the "
@@ -30275,9 +30517,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:106
+#: of felupe.region._boundary.RegionBoundary:112
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:106
+#: of felupe.region._region.Region:113
 msgid ""
 "\\frac{\\partial X_I}{\\partial r_J} &= \\hat{X}_{aI} \\frac{\n"
 "        \\partial h_a}{\\partial r_J\n"
@@ -30298,7 +30540,7 @@ msgstr ""
 "dV &= \\det\\left(\\frac{\\partial X_I}{\\partial r_J}\\right) w"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:133
+#: of felupe.region._region.Region:140
 msgid ""
 "The numeric differential volumes are the products of the determinant of the "
 "geometric gradient :math:`\\frac{\\partial X_I}{\\partial r_J}` and the "
@@ -30307,14 +30549,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:144
+#: of felupe.region._region.Region:151
 msgid ""
 "Cell-volumes may be obtained by cell-wise sums of the differential volumes "
 "located at the quadrature points."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region:150
+#: of felupe.region._region.Region:157
 msgid ""
 "The partial derivative of the first element shape function w.r.t. the "
 "undeformed coordinates evaluated at the second integration point of the last"
@@ -30501,9 +30743,20 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._region.Region.reload:28
+#: of felupe.region._region.Region.reload:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region.reload:28
+#: of felupe.region._region.Region.reload:25
+msgid ""
+"A flag to check the volumes of the cells at the quadrature points (default "
+"is None). If True and the gradient is evaluated, a "
+":class:`~felupe.NegativeVolumeError` is raised if the determinant of the "
+"geometric gradient is negative or zero at a quadrature point of a cell."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
+#: of felupe.region._region.Region.reload:33
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
+#: of felupe.region._region.Region.reload:33
 msgid ""
 "The arrays of the region are evaluated from the undeformed coordinates of "
 "the mesh. If the region was casted by :meth:`~felupe.Region.astype`, the "
@@ -30512,9 +30765,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._region.Region.reload:36
+#: of felupe.region._region.Region.reload:41
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region.reload:36
+#: of felupe.region._region.Region.reload:41
 msgid ""
 "If the points of a mesh are modified and a region was already created with "
 "the mesh, it is important to re-evaluate (reload) the "
@@ -30522,9 +30775,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._region.Region.reload:51
+#: of felupe.region._region.Region.reload:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
-#: of felupe.region._region.Region.reload:51
+#: of felupe.region._region.Region.reload:56
 msgid ":py:obj:`felupe.Mesh.update`"
 msgstr ""
 
@@ -30557,34 +30810,44 @@ msgid "A flag to enforce 3d area normal vectors."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:70
-msgid "Numeric *Differential area vectors*."
+#: of felupe.region._boundary.RegionBoundary:18
+msgid ""
+"A flag to check the volumes of the cells at the quadrature points (default "
+"is True). If True and the gradient is evaluated, a "
+":class:`~felupe.NegativeVolumeError` is raised if the determinant of the "
+"geometric gradient is negative or zero at a quadrature point of a cell. The "
+"normal vectors of reversed cells point inwards."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:76
-msgid "Area unit normal vectors."
+msgid "Numeric *Differential area vectors*."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:82
-msgid "List of standard unit vectors."
-msgstr ""
-
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:84
-msgid "list of ndarray"
+msgid "Area unit normal vectors."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:88
+msgid "List of standard unit vectors."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
+#: of felupe.region._boundary.RegionBoundary:90
+msgid "list of ndarray"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
+#: of felupe.region._boundary.RegionBoundary:94
 msgid ""
 "Numeric *Differential volume element* as norm of *Differential area "
 "vectors*."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:117
+#: of felupe.region._boundary.RegionBoundary:123
 msgid ""
 "The area vectors :math:`d\\boldsymbol{A}`, the area measures :math:`dV`, the"
 " unit normal vectors :math:`\\boldsymbol{n}` and the unit tangent vectors "
@@ -30594,7 +30857,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:138
+#: of felupe.region._boundary.RegionBoundary:144
 msgid ""
 "The numeric differential area vectors are the products of the cofactors of "
 "the geometric gradient :math:`\\partial X_I / \\partial r_J` and the weights"
@@ -30603,7 +30866,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:150
+#: of felupe.region._boundary.RegionBoundary:156
 msgid ""
 "In a boundary region, the numeric differential volumes are the magnitudes of"
 " the differential area vectors. For a quad mesh, the boundary cell volumes "
@@ -30611,14 +30874,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:157
+#: of felupe.region._boundary.RegionBoundary:163
 msgid ""
 "Unit normal vectors are obtained by the ratio of the differential area "
 "vectors and the differential volumes."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:167
+#: of felupe.region._boundary.RegionBoundary:173
 msgid ""
 "The partial derivative of the first element shape function w.r.t. the "
 "undeformed coordinates, evaluated at the second integration point of the "
@@ -30626,26 +30889,26 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:174
+#: of felupe.region._boundary.RegionBoundary:180
 msgid "The faces-cells may be used to create a mesh on the boundary."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:182
+#: of felupe.region._boundary.RegionBoundary:188
 msgid ""
 "A second example shows the standard unit vectors and the area normals, "
 "located at the quadrature points for all edges of a quadrilateral."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:225
+#: of felupe.region._boundary.RegionBoundary:231
 msgid ""
 "A third example shows the standard unit vectors and the area normals, "
 "located at the quadrature points for one face of a hexahedron."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
-#: of felupe.region._boundary.RegionBoundary:271
+#: of felupe.region._boundary.RegionBoundary:277
 msgid ""
 "This examples shows how to evaluate the strain on the faces of the boundary "
 "region. A field can't be used to evaluate the strain of a quad-cell in 3D "
@@ -30720,6 +30983,43 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadBoundary:25
 msgid ":py:obj:`felupe.RegionBoundary`"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionHexahedron:23
+msgid ""
+"The cell type, the element and the default quadrature of the template are "
+"class attributes, which are also available without a region. ``Element`` is "
+"the class of the element and ``Quadrature`` returns a new instance of the "
+"default quadrature, which is used if ``quadrature=None``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
+#: of felupe.mesh._orient.NegativeVolumeError:3
+msgid ""
+"This error is raised by a :class:`~felupe.Region` (with "
+"``check_volumes=True``, the default) if the determinant of the geometric "
+"gradient :math:`\\det(\\partial \\boldsymbol{X} / \\partial "
+"\\boldsymbol{r})` of some cells is negative or zero at one or more "
+"quadrature points, and by :func:`~felupe.mesh.orient_cells` for distorted "
+"cells."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
+#: of felupe.mesh._orient.NegativeVolumeError:11
+msgid ""
+"A cell with negative volumes at all of its quadrature points is reversed, "
+"i.e. its points are given in the reversed order. Its points are reordered by"
+" :meth:`Mesh.orient_cells() <felupe.Mesh.orient_cells>`. A cell with "
+"negative or zero volumes only at some of its quadrature points (or with zero"
+" volumes) is distorted or degenerated and must be corrected in the mesh."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
+#: of felupe.mesh._orient.NegativeVolumeError:17
+msgid ""
+"It is a subclass of :class:`ValueError`. Hence, existing code which catches "
+"a :class:`ValueError` is not affected."
 msgstr ""
 
 #: ../../felupe/docs/felupe/thermal.rst:4
