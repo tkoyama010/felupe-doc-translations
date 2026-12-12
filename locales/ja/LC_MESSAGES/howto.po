@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 08:47+0000\n"
+"POT-Creation-Date: 2026-12-12 13:07+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2025\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -1388,34 +1388,50 @@ msgstr ""
 
 #: ../../felupe/docs/howto/solvers.rst:4
 msgid ""
-"FElupe uses SuperLU as direct sparse solver by default because it is shipped"
-" with SciPy (and SciPy is already a dependency of FElupe). The default "
-"solver :class:`~felupe.solve.SuperLUSolver` uses options of "
-":func:`~scipy.sparse.linalg.splu` which are tuned for the (structurally) "
-"symmetric matrices of the finite element method, also with non-symmetric "
-"values, e.g. of frictional contacts. While it is definitely a good choice "
-"for small to mid-sized problems, faster alternatives are easy to install and"
-" use. This section demonstrates several possibilities, e.g. a fast direct "
-"solver from `PyPardiso <https://github.com/haasad/PyPardisoProject>`_ (``pip"
-" install pypardiso``) and the :func:`~scipy.sparse.linalg.minres` iterative "
-"solver from ``SciPy``. Custom solvers may be passed to the evaluation of a "
-":class:`~felupe.Job`."
+"The default solver of FElupe is :class:`~felupe.solve.FElupeSolver`. It uses"
+" the sparse direct solver of `felupe-faer <https://github.com/adtzlr/felupe-"
+"faer>`_, based on the supernodal factorizations of `faer "
+"<https://github.com/sarah-quinones/faer-rs>`_, if it is installed (``pip "
+"install felupe[faer]``, also included in ``pip install felupe[all]``). "
+"Otherwise, it uses SuperLU of SciPy (and SciPy is already a dependency of "
+"FElupe), see :class:`~felupe.solve.SuperLUSolver`. Its options of "
+":func:`~scipy.sparse.linalg.splu` are tuned for the (structurally) symmetric"
+" matrices of the finite element method, also with non-symmetric values, e.g."
+" of frictional contacts. While SuperLU is definitely a good choice for small"
+" to mid-sized problems, felupe-faer is faster, especially for larger models "
+"in 3d. This section demonstrates several other possibilities, e.g. a fast "
+"direct solver from `PyPardiso <https://github.com/haasad/PyPardisoProject>`_"
+" (``pip install pypardiso``) and the :func:`~scipy.sparse.linalg.minres` "
+"iterative solver from ``SciPy``. Custom solvers may be passed to the "
+"evaluation of a :class:`~felupe.Job`."
 msgstr ""
 
-#: ../../felupe/docs/howto/solvers.rst:24
+#: ../../felupe/docs/howto/solvers.rst:28
+msgid ""
+"The backend of the default solver may also be chosen explicitly. Keyword "
+"arguments are passed to the solver of the backend."
+msgstr ""
+
+#: ../../felupe/docs/howto/solvers.rst:33
+msgid ""
+"Ensure to have `felupe-faer <https://github.com/adtzlr/felupe-faer>`_ "
+"installed."
+msgstr ""
+
+#: ../../felupe/docs/howto/solvers.rst:58
 msgid "Solvers from SciPy Sparse:"
 msgstr ""
 
-#: ../../felupe/docs/howto/solvers.rst:46
+#: ../../felupe/docs/howto/solvers.rst:83
 msgid "``minres`` may be replaced by another iterative method, e.g. ``cg``."
 msgstr ""
 
-#: ../../felupe/docs/howto/solvers.rst:57
+#: ../../felupe/docs/howto/solvers.rst:94
 msgid "Solvers from external packages:"
 msgstr ""
 
-#: ../../felupe/docs/howto/solvers.rst:61
-#: ../../felupe/docs/howto/solvers.rst:73
+#: ../../felupe/docs/howto/solvers.rst:98
+#: ../../felupe/docs/howto/solvers.rst:110
 msgid ""
 "Ensure to have `PyPardiso <https://github.com/haasad/PyPardisoProject>`_  "
 "installed."

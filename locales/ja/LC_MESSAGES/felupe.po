@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-06 05:02+0000\n"
+"POT-Creation-Date: 2026-12-12 13:07+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -232,7 +232,7 @@ msgstr ""
 #: ../../felupe/docs/felupe/quadrature.rst:32
 #: ../../felupe/docs/felupe/region.rst:42
 #: ../../felupe/docs/felupe/thermal.rst:28
-#: ../../felupe/docs/felupe/tools.rst:51 ../../felupe/docs/felupe/view.rst:35
+#: ../../felupe/docs/felupe/tools.rst:53 ../../felupe/docs/felupe/view.rst:35
 msgid "**Detailed API Reference**"
 msgstr ""
 
@@ -502,6 +502,8 @@ msgstr ""
 #: of felupe.quadrature._triangle.Triangle:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._region.Region.screenshot:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve.FElupeSolver.solver:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver.factorize:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_thermal.pydocstring
@@ -920,7 +922,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:52
+#: of felupe.mechanics._job.Job.evaluate:54
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.JobState:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_multipoint/_constraint.pydocstring
@@ -1001,7 +1003,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_animation_writer.pydocstring
 #: of felupe.plugins._animation_writer.AnimationWriterPlugin:27
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:57
+#: of felupe.plugins._cutback.CutbackPlugin:58
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
 #: of felupe.plugins._cutback.CutbackPlugin.restore:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_dashboard/_plugin.pydocstring
@@ -1048,8 +1050,12 @@ msgstr ""
 #: of felupe.region._region.Region.copy:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_region.pydocstring
 #: of felupe.region._region.Region.reload:32
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:57
+#: of felupe.solve._superlu.SuperLUSolver:59
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_heat_flux.pydocstring
 #: of felupe.thermal._solidbody_heat_flux.SolidBodyHeatFlux:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_surface_heat_transfer.pydocstring
@@ -1068,7 +1074,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
 #: of felupe.tools._newton.embed:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:94
+#: of felupe.tools._newton.newtonraphson:97
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
 #: of felupe.tools._post.curve:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
@@ -1727,7 +1733,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_characteristic_curve.pydocstring
 #: of felupe.plugins._characteristic_curve.CharacteristicCurvePlugin:16
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:148
+#: of felupe.plugins._cutback.CutbackPlugin:149
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_dashboard/_plugin.pydocstring
 #: of felupe.plugins._dashboard._plugin.DashboardWidgetPlugin:141
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_dashboard/_plugin.pydocstring
@@ -1786,8 +1792,10 @@ msgstr ""
 #: of felupe.region._templates.RegionTriangle:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangleMINI:4
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:45
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:190
+#: of felupe.solve._superlu.SuperLUSolver:203
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_heat_flux.pydocstring
 #: of felupe.thermal._solidbody_heat_flux.SolidBodyHeatFlux:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_surface_heat_transfer.pydocstring
@@ -1800,7 +1808,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
 #: of felupe.tools._newton.NewtonConvergenceError:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:334
+#: of felupe.tools._newton.newtonraphson:337
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
 #: of felupe.tools._post.curve:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
@@ -2151,6 +2159,8 @@ msgstr ""
 #: felupe.plugins._characteristic_curve.CharacteristicCurvePlugin.to_arrays:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._region.Region.screenshot:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve.FElupeSolver.solver:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver.factorize:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_thermal.pydocstring
@@ -2311,6 +2321,8 @@ msgstr ""
 #: of felupe.mesh._mesh.Mesh.get_point_ids_shared:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._region.Region.screenshot:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve.FElupeSolver.solver:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver.factorize:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_thermal.pydocstring
@@ -3099,8 +3111,10 @@ msgstr ""
 #: of felupe.quadrature._tetra.Tetrahedron:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:56
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:34
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:159
+#: of felupe.solve._superlu.SuperLUSolver:172
 msgid "References"
 msgstr ""
 
@@ -3212,7 +3226,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_time_step.pydocstring
 #: of felupe.mechanics._time_step.TimeStep:77
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:180
+#: of felupe.plugins._cutback.CutbackPlugin:181
 msgid ":py:obj:`felupe.Step`"
 msgstr ""
 
@@ -16058,7 +16072,7 @@ msgstr ""
 msgid ":py:obj:`felupe.project`"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:42:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:44:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_container.pydocstring
 #: of felupe.field._container.FieldContainer.plot:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_container.pydocstring
@@ -19531,7 +19545,7 @@ msgstr ":py:obj:`Step <felupe.Step>`\\ \\(items\\[\\, ramp\\, boundaries\\]\\)"
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:126
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:59
+#: of felupe.mechanics._job.Job.evaluate:61
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_protocol.pydocstring
 #: of felupe.mechanics._protocol.Item:89
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_step.pydocstring
@@ -19541,7 +19555,7 @@ msgstr ":py:obj:`Step <felupe.Step>`\\ \\(items\\[\\, ramp\\, boundaries\\]\\)"
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_time_step.pydocstring
 #: of felupe.mechanics._time_step.TimeStep:78
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:181
+#: of felupe.plugins._cutback.CutbackPlugin:182
 msgid ""
 "A Step with multiple substeps, subsequently depending on the solution of the"
 " previous substep."
@@ -19707,7 +19721,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:135
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:187
+#: of felupe.plugins._cutback.CutbackPlugin:188
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_linesearch.pydocstring
 #: of felupe.plugins._linesearch.LinesearchPlugin:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_plugin.pydocstring
@@ -19763,7 +19777,7 @@ msgid ":py:obj:`EventDispatcher <felupe.EventDispatcher>`\\ \\(\\[plugins\\]\\)"
 msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:47:<autosummary>:1
-#: ../../felupe/docs/felupe/tools.rst:28:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:30:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_plugin.pydocstring
 #: of felupe.plugins._plugin.Plugin:53
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_event_dispatcher.pydocstring
@@ -19778,7 +19792,7 @@ msgid ""
 msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:47:<autosummary>:1
-#: ../../felupe/docs/felupe/tools.rst:28:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:30:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_plugin.pydocstring
 #: of felupe.plugins._plugin.Plugin:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_event_dispatcher.pydocstring
@@ -20239,7 +20253,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
 #: of felupe.mechanics._solidbody.SolidBody.restore:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:190
+#: of felupe.plugins._cutback.CutbackPlugin:191
 msgid "Return a checkpoint of the solid body."
 msgstr ""
 
@@ -20269,7 +20283,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
 #: of felupe.mechanics._solidbody.SolidBody.restore:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:189
+#: of felupe.plugins._cutback.CutbackPlugin:190
 msgid ":py:obj:`felupe.SolidBody.checkpoint`"
 msgstr ""
 
@@ -21129,7 +21143,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:128
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:61
+#: of felupe.mechanics._job.Job.evaluate:63
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_step.pydocstring
 #: of felupe.mechanics._step.Step:49
 msgid ":py:obj:`CharacteristicCurve`"
@@ -21510,7 +21524,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:36
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:54
+#: of felupe.plugins._cutback.CutbackPlugin:55
 msgid "list of int"
 msgstr ""
 
@@ -21524,7 +21538,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:43
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:45
+#: of felupe.plugins._cutback.CutbackPlugin:46
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_linesearch.pydocstring
 #: of felupe.plugins._linesearch.LinesearchPlugin:25
 msgid "list of list of float"
@@ -21579,7 +21593,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:125
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:58
+#: of felupe.mechanics._job.Job.evaluate:60
 msgid ":py:obj:`Step`"
 msgstr ""
 
@@ -21588,7 +21602,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:131
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:64
+#: of felupe.mechanics._job.Job.evaluate:66
 msgid ":py:obj:`tools.NewtonResult`"
 msgstr ""
 
@@ -21598,7 +21612,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:132
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:65
+#: of felupe.mechanics._job.Job.evaluate:67
 msgid "A data class which represents the result found by Newton's method."
 msgstr ""
 
@@ -21659,7 +21673,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_progress.pydocstring
 #: of felupe.plugins._progress.ProgressPlugin:3
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:65
+#: of felupe.tools._newton.newtonraphson:68
 msgid ""
 "Verbosity level to control how messages are printed during evaluation. If 1 "
 "or True and ``tqdm`` is installed, a progress bar is shown. If ``tqdm`` is "
@@ -21701,25 +21715,27 @@ msgid ""
 "Optional keyword arguments for :meth:`~felupe.Step.generate`. If "
 "``parallel=True``, it is added as ``kwargs[\"parallel\"] = True`` to the "
 "dict of additional keyword arguments. If ``x0`` is present in "
-"``kwargs.keys()``, it is used as the mesh for the XDMF time series writer."
+"``kwargs.keys()``, it is used as the mesh for the XDMF time series writer. "
+"If ``solver`` is not given (or None), one new instance of "
+":class:`~felupe.solve.FElupeSolver` is used for all steps of the job."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:48
+#: of felupe.mechanics._job.Job.evaluate:50
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_event_dispatcher.pydocstring
 #: of felupe.tools._event_dispatcher.Context:3
 msgid "The job object."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:53
+#: of felupe.mechanics._job.Job.evaluate:55
 msgid ""
 "Requires ``meshio`` and ``h5py`` if ``filename`` is not None. Also requires "
 "``tqdm`` for an interactive progress bar if ``verbose=True``."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
-#: of felupe.mechanics._job.Job.evaluate:62
+#: of felupe.mechanics._job.Job.evaluate:64
 msgid ""
 "A job with a list of steps and a method to evaluate them. Force-displacement"
 " curve data is tracked during evaluation for a given "
@@ -22382,12 +22398,13 @@ msgid ""
 ":class:`~felupe.LinesearchPlugin`, floating-point errors (e.g. of "
 "``numpy.errstate(invalid=\"raise\")``), errors of :mod:`numpy.linalg`, e.g. "
 "of a singular matrix, as well as runtime errors of the sparse solvers, e.g. "
-"the :class:`RuntimeError` of :class:`~felupe.solve.SuperLUSolver` (default) "
-"and :func:`scipy.sparse.linalg.spsolve` if the factorization of a nearly "
+"the :class:`RuntimeError` of :class:`~felupe.solve.SuperLUSolver` and "
+":func:`scipy.sparse.linalg.spsolve` if the factorization of a nearly "
 "singular matrix fails. The subclasses :class:`NotImplementedError` and "
 ":class:`RecursionError` of :class:`RuntimeError` are programming errors, "
 "which are raised without a cutback (unless they are given explicitly). An "
 "exactly singular matrix does not raise an error. Instead, "
+":class:`~felupe.solve.FElupeSolver` (default, both backends), "
 ":class:`~felupe.solve.SuperLUSolver` and :func:`scipy.sparse.linalg.spsolve`"
 " return NaN values (which leads to a "
 ":class:`~felupe.NewtonConvergenceError`) and :func:`pypardiso.spsolve` "
@@ -22395,7 +22412,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:40
+#: of felupe.plugins._cutback.CutbackPlugin:41
 msgid ""
 "The load factors of the converged increments for each substep, e.g. "
 "``[1.0]`` for a substep without a cutback or ``[0.5, 1.0]`` for a substep "
@@ -22404,7 +22421,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:49
+#: of felupe.plugins._cutback.CutbackPlugin:50
 msgid ""
 "The number of cutbacks for each substep, i.e. the number of reductions of "
 "the increment after failed attempts. This includes the reductions after "
@@ -22413,7 +22430,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:58
+#: of felupe.plugins._cutback.CutbackPlugin:59
 msgid ""
 "The plugin requires a :class:`~felupe.Job` (or the hooks of "
 ":meth:`~felupe.Step.generate_states`). Before each substep, a checkpoint of "
@@ -22429,14 +22446,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:69
+#: of felupe.plugins._cutback.CutbackPlugin:70
 msgid ""
 "\\boldsymbol{v}(t) = \\boldsymbol{v}_0 + t\\ \\left(\n"
 "    \\boldsymbol{v}_1 - \\boldsymbol{v}_0 \\right)"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:75
+#: of felupe.plugins._cutback.CutbackPlugin:76
 msgid ""
 "After a converged increment, the unknowns are linked to its result by "
 "``context.solve()``, a new checkpoint is created, the load factor is "
@@ -22453,7 +22470,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:88
+#: of felupe.plugins._cutback.CutbackPlugin:89
 msgid ""
 "The limit applies to the size of the increment, not to the number of failed "
 "attempts. An increased increment which fails is reduced again without "
@@ -22467,7 +22484,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:97
+#: of felupe.plugins._cutback.CutbackPlugin:98
 msgid ""
 "The increments are internal to the substep, i.e. only the result of the last"
 " increment is handed back to the :class:`~felupe.Step` and the hooks "
@@ -22477,7 +22494,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:103
+#: of felupe.plugins._cutback.CutbackPlugin:104
 msgid ""
 "**State of the items**: A checkpoint consists of the values of the unknowns "
 "and of the checkpoints of all items (and ramped items) which provide the "
@@ -22499,7 +22516,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:123
+#: of felupe.plugins._cutback.CutbackPlugin:124
 msgid ""
 "The time of a :class:`~felupe.TimeStep` is part of the ramp. Hence, it is "
 "interpolated and each increment of a subdivided substep uses its own time "
@@ -22513,7 +22530,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:133
+#: of felupe.plugins._cutback.CutbackPlugin:134
 msgid ""
 "**Values of the previous substep**: The values of the ramp of the previous "
 "substep are taken from the substeps which were already evaluated with this "
@@ -22525,7 +22542,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:143
+#: of felupe.plugins._cutback.CutbackPlugin:144
 msgid ""
 "A cutback may be combined with a :class:`~felupe.LinesearchPlugin`, "
 "``Job(steps, plugins=[LinesearchPlugin(), CutbackPlugin()])``. Then, a "
@@ -22533,7 +22550,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:149
+#: of felupe.plugins._cutback.CutbackPlugin:150
 msgid ""
 "A coarse cube is compressed by 70% in a single substep. The first Newton "
 "increment leads to inadmissible deformation gradients and to NaN values in "
@@ -22541,7 +22558,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:169
+#: of felupe.plugins._cutback.CutbackPlugin:170
 msgid ""
 "The second substep is subdivided into increments. The load factors of the "
 "converged increments are stored in the plugin, one list for each substep."
@@ -22550,7 +22567,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.JobState:22
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:183
+#: of felupe.plugins._cutback.CutbackPlugin:184
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_plugin.pydocstring
 #: of felupe.plugins._plugin.Plugin:61
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_event_dispatcher.pydocstring
@@ -22559,7 +22576,7 @@ msgid ":py:obj:`felupe.SubstepState`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:184
+#: of felupe.plugins._cutback.CutbackPlugin:185
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_plugin.pydocstring
 #: of felupe.plugins._plugin.Plugin:62
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_event_dispatcher.pydocstring
@@ -22568,7 +22585,7 @@ msgid "A class to keep track of the state of a substep."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
-#: of felupe.plugins._cutback.CutbackPlugin:186
+#: of felupe.plugins._cutback.CutbackPlugin:187
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_plugin.pydocstring
 #: of felupe.plugins._plugin.Plugin:67
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
@@ -31399,66 +31416,86 @@ msgstr ""
 msgid "**Linear Solver**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:21:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:23:<autosummary>:1
+msgid ":py:obj:`solve.FElupeSolver <felupe.solve.FElupeSolver>`\\ \\(\\[backend\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/tools.rst:23:<autosummary>:1
+msgid "The default sparse direct solver of FElupe."
+msgstr ""
+
+#: ../../felupe/docs/felupe/tools.rst:23:<autosummary>:1
 msgid ""
 ":py:obj:`solve.SuperLUSolver <felupe.solve.SuperLUSolver>`\\ "
 "\\(\\[permc\\_spec\\, ...\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:21:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:23:<autosummary>:1
 msgid ""
 "A sparse direct solver by :func:`scipy.sparse.linalg.splu` (SuperLU), tuned "
 "for the linear equation systems of the finite element method."
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:22
+#: ../../felupe/docs/felupe/tools.rst:23:<autosummary>:1
+msgid ""
+":py:obj:`solve.nested_dissection <felupe.solve.nested_dissection>`\\ "
+"\\(A\\[\\, leaf\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/tools.rst:23:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:1
+msgid "Return a nested dissection ordering of a sparse matrix, see [1]_."
+msgstr ""
+
+#: ../../felupe/docs/felupe/tools.rst:24
 msgid "**Event Dispatcher**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:28:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:30:<autosummary>:1
 msgid ""
 ":py:obj:`tools.EventDispatcher <felupe.tools.EventDispatcher>`\\ "
 "\\(\\[plugins\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:28:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:30:<autosummary>:1
 msgid ""
 ":py:obj:`tools.Context <felupe.tools.Context>`\\ \\(\\[job\\, step\\, "
 "substep\\, items\\, ...\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:29
+#: ../../felupe/docs/felupe/tools.rst:31
 msgid "**Export of Results**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:34:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:36:<autosummary>:1
 msgid ":py:obj:`save <felupe.save>`\\ \\(region\\, field\\[\\, forces\\, gradient\\, ...\\]\\)"
 msgstr ":py:obj:`save <felupe.save>`\\ \\(region\\, field\\[\\, forces\\, gradient\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/tools.rst:34:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:36:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_save.pydocstring
 #: of felupe.tools._save.save:1
 msgid "Write field-data to a VTU file."
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:35
+#: ../../felupe/docs/felupe/tools.rst:37
 msgid "**Convert Cell-Data to Point-Data**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:42:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:44:<autosummary>:1
 msgid ":py:obj:`topoints <felupe.topoints>`\\ \\(values\\, region\\[\\, average\\, mean\\]\\)"
 msgstr ""
 ":py:obj:`topoints <felupe.topoints>`\\ \\(values\\, region\\[\\, average\\, "
 "mean\\]\\)"
 
-#: ../../felupe/docs/felupe/tools.rst:42:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:44:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.topoints:1
 msgid ""
 "Shift array of values located at quadrature points of cells to mesh-points."
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:42:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:44:<autosummary>:1
 msgid ""
 ":py:obj:`project <felupe.project>`\\ \\(values\\, region\\[\\, average\\, "
 "mean\\, dV\\, ...\\]\\)"
@@ -31466,7 +31503,7 @@ msgstr ""
 ":py:obj:`project <felupe.project>`\\ \\(values\\, region\\[\\, average\\, "
 "mean\\, dV\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/tools.rst:42:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:44:<autosummary>:1
 msgid ""
 ":py:obj:`tools.extrapolate <felupe.tools.extrapolate>`\\ \\(values\\, "
 "region\\[\\, average\\, ...\\]\\)"
@@ -31474,7 +31511,7 @@ msgstr ""
 ":py:obj:`tools.extrapolate <felupe.tools.extrapolate>`\\ \\(values\\, "
 "region\\[\\, average\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/tools.rst:42:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:44:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.extrapolate:1
 msgid ""
@@ -31482,15 +31519,15 @@ msgid ""
 "points to mesh-points."
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:43
+#: ../../felupe/docs/felupe/tools.rst:45
 msgid "**Reaction-Force and -Moment**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:50:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:52:<autosummary>:1
 msgid ":py:obj:`tools.force <felupe.tools.force>`\\ \\(field\\, forces\\, boundary\\)"
 msgstr ":py:obj:`tools.force <felupe.tools.force>`\\ \\(field\\, forces\\, boundary\\)"
 
-#: ../../felupe/docs/felupe/tools.rst:50:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:52:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
 #: of felupe.tools._post.force:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
@@ -31498,7 +31535,7 @@ msgstr ":py:obj:`tools.force <felupe.tools.force>`\\ \\(field\\, forces\\, bound
 msgid "Return the sum of the force vectors at the points of a boundary."
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:50:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:52:<autosummary>:1
 msgid ""
 ":py:obj:`tools.moment <felupe.tools.moment>`\\ \\(field\\, forces\\, "
 "boundary\\[\\, ...\\]\\)"
@@ -31506,7 +31543,7 @@ msgstr ""
 ":py:obj:`tools.moment <felupe.tools.moment>`\\ \\(field\\, forces\\, "
 "boundary\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/tools.rst:50:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:52:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
 #: of felupe.tools._post.force:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
@@ -31514,11 +31551,11 @@ msgstr ""
 msgid "Return the sum of the moment vectors at the points of a boundary."
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:50:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:52:<autosummary>:1
 msgid ":py:obj:`tools.curve <felupe.tools.curve>`\\ \\(x\\, y\\[\\, num\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/tools.rst:50:<autosummary>:1
+#: ../../felupe/docs/felupe/tools.rst:52:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
 #: of felupe.tools._post.curve:1
 msgid "Return the data points and an interpolated curve of given (x, y) data."
@@ -31674,27 +31711,30 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
 #: of felupe.tools._newton.newtonraphson:61
 msgid ""
-"A sparse or dense solver with the signature ``x = solver(A, b)`` (default is"
-" :class:`~felupe.solve.SuperLUSolver`). For a more performant alternative "
-"install PyPardiso and use :func:`pypardiso.spsolve`."
+"A sparse or dense solver with the signature ``x = solver(A, b)``. If None "
+"(default), a new instance of :class:`~felupe.solve.FElupeSolver` is used, "
+"which uses felupe-faer if installed by ``pip install felupe[faer]``, "
+"otherwise :class:`~felupe.solve.SuperLUSolver`. A given "
+":class:`~felupe.solve.FElupeSolver` is reset at the beginning, see "
+":meth:`FElupeSolver.reset() <felupe.solve.FElupeSolver.reset>`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:72
+#: of felupe.tools._newton.newtonraphson:75
 msgid ""
 "If verbose is True, choose a backend for ``tqdm`` (``\"tqdm\"``, "
 "``\"auto\"`` or ``\"notebook\"``). Default is ``\"tqdm\"``."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:75
+#: of felupe.tools._newton.newtonraphson:78
 msgid ""
 "An optional EventDispatcher to trigger events during evaluation. Default is "
 "None."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:78
+#: of felupe.tools._newton.newtonraphson:81
 msgid ""
 "A list of plugins with hooks to be used during evaluation, e.g. a "
 ":class:`~felupe.LinesearchPlugin`. If a ``dispatcher`` is given, the plugins"
@@ -31705,7 +31745,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:78
+#: of felupe.tools._newton.newtonraphson:81
 msgid ""
 "A list of plugins with hooks to be used during evaluation, e.g. a "
 ":class:`~felupe.LinesearchPlugin`. If a ``dispatcher`` is given, the plugins"
@@ -31713,7 +31753,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:82
+#: of felupe.tools._newton.newtonraphson:85
 msgid ""
 "The arguments ``callback``, ``callback_kwargs`` and ``progress_bar`` are "
 "removed. A plugin with the hook ``after_iteration`` replaces the "
@@ -31721,12 +31761,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:88
+#: of felupe.tools._newton.newtonraphson:91
 msgid "The result object."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:91
+#: of felupe.tools._newton.newtonraphson:94
 msgid ""
 "If the solution of the linearized equation system contains NaN values or if"
 "     the maximum number of iterations is reached (a subclass of     "
@@ -31734,7 +31774,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:95
+#: of felupe.tools._newton.newtonraphson:98
 msgid ""
 "Nonlinear equilibrium equations :math:`f(x)` as a function of the unknowns "
 ":math:`x` are solved by linearization of :math:`f` at a valid starting point"
@@ -31742,53 +31782,53 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:99
+#: of felupe.tools._newton.newtonraphson:102
 msgid "f(x_0) = 0"
 msgstr "f(x_0) = 0"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:104
+#: of felupe.tools._newton.newtonraphson:107
 msgid "The linearization is given in Eq. :eq:`newton-lin`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:106
+#: of felupe.tools._newton.newtonraphson:109
 msgid "f(x_0 + dx) \\approx f(x_0) + K(x_0) \\ dx \\ (= 0)"
 msgstr "f(x_0 + dx) \\approx f(x_0) + K(x_0) \\ dx \\ (= 0)"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:111
+#: of felupe.tools._newton.newtonraphson:114
 msgid ""
 "with the Jacobian as in Eq. :eq:`newton-jac`, evaluated at given unknowns "
 ":math:`x_0`,"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:114
+#: of felupe.tools._newton.newtonraphson:117
 msgid "K(x_0) = \\frac{\\partial f}{\\partial x}(x_0)"
 msgstr "K(x_0) = \\frac{\\partial f}{\\partial x}(x_0)"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:119
+#: of felupe.tools._newton.newtonraphson:122
 msgid ""
 "and is rearranged to an equation system with left- and right-hand sides, see"
 " Eq. :eq:`newton-lhs-rhs`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:122
+#: of felupe.tools._newton.newtonraphson:125
 msgid "K(x_0) \\ dx = -f(x_0)"
 msgstr "K(x_0) \\ dx = -f(x_0)"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:127
+#: of felupe.tools._newton.newtonraphson:130
 msgid ""
 "After a solution is found, the unknowns are updated, see Eq. :eq:`newton-"
 "update-0`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:129
+#: of felupe.tools._newton.newtonraphson:132
 msgid ""
 "dx &= \\text{solve} \\left( K(x_0), -f(x_0) \\right) \\nonumber\n"
 "\n"
@@ -31796,7 +31836,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:136
+#: of felupe.tools._newton.newtonraphson:139
 msgid ""
 "Repeated evaluations lead to an incrementally updated solution of :math:`x`."
 " Herein, :math:`x_n` refer to the initial unknowns whereas :math:`x` are the"
@@ -31804,13 +31844,13 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:141
+#: of felupe.tools._newton.newtonraphson:144
 msgid ""
 "The subscript :math:`(\\bullet)_{n+1}` is dropped for easier readability."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:143
+#: of felupe.tools._newton.newtonraphson:146
 msgid ""
 "dx &= \\text{solve} \\left( K(x_n), -f(x_n) \\right) \\nonumber\n"
 "\n"
@@ -31818,7 +31858,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:150
+#: of felupe.tools._newton.newtonraphson:153
 msgid ""
 "Then, the nonlinear equilibrium equations are evaluated with the updated "
 "unknowns :math:`f(x)`. The procedure is repeated until convergence is "
@@ -31828,12 +31868,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:156
+#: of felupe.tools._newton.newtonraphson:159
 msgid "||f_1(x)|| < \\text{atol} + \\text{tol}\\ f_\\text{ref}"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:161
+#: of felupe.tools._newton.newtonraphson:164
 msgid ""
 "The reference norm is the larger of the norm of the objective function on "
 "the prescribed degrees of freedom :math:`f_0(x)` (the reaction forces) and, "
@@ -31843,12 +31883,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:167
+#: of felupe.tools._newton.newtonraphson:170
 msgid "f_\\text{ref} = \\max \\left( ||f_0(x)||, \\max_i ||f(x) - f_i(x)|| \\right)"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:172
+#: of felupe.tools._newton.newtonraphson:175
 msgid ""
 "The norm of the objective function without one of the items is the norm of "
 "the forces which the other items exert on this item, e.g. the forces of a "
@@ -31862,7 +31902,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:181
+#: of felupe.tools._newton.newtonraphson:184
 msgid ""
 "In a (nearly) force-free state, e.g. for a rigid body motion of a solid body"
 " before it gets in contact, the reference norm is zero up to round-off "
@@ -31893,7 +31933,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:207
+#: of felupe.tools._newton.newtonraphson:210
 msgid ""
 "\\text{atol} = c \\left|\\left| \\left(\n"
 "    \\varepsilon_x \\sqrt{(K(x_n) \\circ K(x_n))\\ (x \\circ x)}\n"
@@ -31902,7 +31942,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:215
+#: of felupe.tools._newton.newtonraphson:218
 msgid ""
 "It is evaluated by the check of the convergence of each iteration and it is "
 "invariant to the units of the model. The machine epsilon "
@@ -31923,12 +31963,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:232
+#: of felupe.tools._newton.newtonraphson:235
 msgid "\\text{norm}(f) = \\frac{||f_1(x)||}{f_\\text{ref} + \\text{atol} / \\text{tol}}"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:237
+#: of felupe.tools._newton.newtonraphson:240
 msgid ""
 "The reference norm includes the forces between the items and the absolute "
 "tolerance is a bound of the round-off errors of the objective function. "
@@ -31943,7 +31983,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:249
+#: of felupe.tools._newton.newtonraphson:252
 msgid ""
 "The first term of the absolute tolerance is the root-sum-square instead of "
 "the sums of the absolute values of the products of the Jacobian and the "
@@ -31957,7 +31997,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:260
+#: of felupe.tools._newton.newtonraphson:263
 msgid ""
 "The attainable norm of the objective function is limited by the precision of"
 " its data type and by the precision of the unknowns. An increment which is "
@@ -31977,12 +32017,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:275
+#: of felupe.tools._newton.newtonraphson:278
 msgid "\\text{tol} = \\sqrt{\\varepsilon}"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:280
+#: of felupe.tools._newton.newtonraphson:283
 msgid ""
 "This is approximately ``1.490e-8`` for double-precision (``float64``) and "
 "``3.453e-4`` for single-precision (``float32``), e.g. of fields cast to "
@@ -31996,7 +32036,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:289
+#: of felupe.tools._newton.newtonraphson:292
 msgid ""
 "Plugins may modify the update of the unknowns in the ``after_linear_solve`` "
 "hook, see :class:`~felupe.tools.IterationState`. E.g., a backtracking line "
@@ -32005,12 +32045,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:294
+#: of felupe.tools._newton.newtonraphson:297
 msgid "x = x_n + \\alpha\\ dx"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:299
+#: of felupe.tools._newton.newtonraphson:302
 msgid ""
 "A plugin with the hook ``after_iteration`` replaces the ``callback`` "
 "(removed in 12.0.0), which was called after each completed iteration. The "
@@ -32024,25 +32064,25 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:331
+#: of felupe.tools._newton.newtonraphson:334
 msgid ""
 "The plugin gets the same values as the callback, after each completed "
 "iteration."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:359
+#: of felupe.tools._newton.newtonraphson:362
 msgid "Newton's method had success"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:364
+#: of felupe.tools._newton.newtonraphson:367
 msgid ""
 "and 4 iterations were needed to converge within the specified tolerance."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_newton.pydocstring
-#: of felupe.tools._newton.newtonraphson:369
+#: of felupe.tools._newton.newtonraphson:372
 msgid ""
 "The norm of the objective function for all active degrees of freedom is "
 "lower than 3e-15."
@@ -32167,6 +32207,167 @@ msgid ""
 " first fields of the global field container."
 msgstr ""
 
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:1
+msgid ""
+"The default sparse direct solver of FElupe. An instance is a solver function"
+" ``x = solver(A, b)``, e.g. for :meth:`Job.evaluate(solver=solver) "
+"<felupe.Job.evaluate>`, :func:`~felupe.newtonraphson`, "
+":func:`~felupe.project` and :func:`~felupe.solve.solve`. It solves the "
+"linear equation system by one of the following backends."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:7
+msgid ""
+"``\"faer\"``: :class:`felupe_faer.FaerSolver` of `felupe-faer "
+"<https://github.com/adtzlr/felupe-faer>`_, a sparse direct solver based on "
+"the supernodal :math:`LDL^T` and :math:`LU` factorizations of `faer "
+"<https://github.com/sarah-quinones/faer-rs>`_ with a nested dissection "
+"ordering by METIS. The ordering and the symbolic factorization are re-used "
+"as long as the sparsity pattern of the matrix does not change, e.g. in the "
+"Newton-Raphson iterations. It is an optional dependency of FElupe, see the "
+"installation below."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:14
+msgid ""
+"``\"superlu\"``: :class:`~felupe.solve.SuperLUSolver`, based on SuperLU of "
+"SciPy."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:16
+msgid ""
+"The backend of the solver, ``\"faer\"`` or ``\"superlu\"``. If None "
+"(default), ``\"faer\"`` is used if felupe-faer is installed, otherwise "
+"``\"superlu\"``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:19
+msgid ""
+"Optional keyword-arguments for the solver of the backend, i.e. for "
+":class:`felupe_faer.FaerSolver` or :class:`~felupe.solve.SuperLUSolver`. As "
+"the arguments of both solvers differ, specify the backend for solver-"
+"specific arguments."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:27
+msgid "The optional dependency felupe-faer is installed by"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:33
+msgid "and it is also included in ``pip install felupe[all]``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:35
+msgid ""
+"The solver of the backend is created on the first call (or on the first "
+"access of :attr:`solver`), i.e. ``import felupe`` does not import felupe-"
+"faer. If felupe-faer is installed but fails to import (with the default "
+"``backend=None``), an :class:`ImportWarning` is emitted and the backend "
+"``\"superlu\"`` is used."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:40
+msgid ""
+"Both solvers return a 1d-array for a single right-hand side with the shape "
+"``(n, 1)``, like :func:`scipy.sparse.linalg.spsolve`, and NaN-values with a "
+":class:`~scipy.sparse.linalg.MatrixRankWarning` for a singular matrix."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:65
+msgid ""
+"The backend is chosen explicitly, e.g. SuperLU with a nested dissection "
+"ordering."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:75
+msgid ":py:obj:`felupe.solve.SuperLUSolver`"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver:76
+msgid ""
+"A sparse direct solver by SuperLU, tuned for the linear equation systems of "
+"the finite element method."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver.__call__:1
+msgid ""
+"Solve the linear equation system ``A x = b`` by the solver of the backend."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver.__call__:3
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
+#: of felupe.solve._superlu.SuperLUSolver.__call__:3
+msgid "The square matrix of the linear equation system."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver.__call__:5
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
+#: of felupe.solve._superlu.SuperLUSolver.__call__:5
+msgid ""
+"The right-hand side(s) with the shape ``(n,)``, ``(n, 1)`` or ``(n, m)``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver.__call__:8
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
+#: of felupe.solve._superlu.SuperLUSolver.__call__:8
+msgid ""
+"The solution with the shape ``(n,)`` for a single right-hand side or ``(n, "
+"m)`` for multiple right-hand sides."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve.FElupeSolver.backend:1
+msgid ""
+"The backend of the solver, ``\"faer\"`` or ``\"superlu\"``. For the default "
+"``backend=None``, felupe-faer is imported to check if it is available."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver.reset:1
+msgid ""
+"Reset the solver of the backend at the beginning of a new Newton-Raphson "
+"solve, if it was already created and if it supports a reset, see "
+":meth:`felupe_faer.FaerSolver.reset` (felupe-faer >= 0.5.0)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve._felupe.FElupeSolver.reset:5
+msgid ""
+"The fallbacks of :class:`felupe_faer.FaerSolver` to double precision and to "
+"the :math:`LU` decompositions are sticky for the analyzed sparsity pattern. "
+"A reset restores the :math:`LDL^T` decomposition (and the precision) of the "
+"first attempt, without a new analysis of the pattern. This is called by "
+":func:`~felupe.newtonraphson` at the beginning, i.e. for each substep of a "
+":class:`~felupe.Job`. Otherwise, e.g. the (nearly) singular matrix of a "
+"diverged attempt of a cutback would move the solver on to the :math:`LU` "
+"decomposition for all remaining substeps. "
+":class:`~felupe.solve.SuperLUSolver` has no state to reset."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
+#: of felupe.solve.FElupeSolver.solver:1
+msgid ""
+"The solver of the backend, i.e. an instance of "
+":class:`felupe_faer.FaerSolver` or :class:`~felupe.solve.SuperLUSolver`. It "
+"is created on the first access."
+msgstr ""
+
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver:1
 msgid ""
@@ -32183,12 +32384,13 @@ msgstr ""
 msgid ""
 "The fill-reducing ordering of the columns. Default is ``\"MMD_AT_PLUS_A\"``,"
 " the minimum degree ordering of the structure of :math:`\\boldsymbol{A}^T + "
-"\\boldsymbol{A}`. Others are ``\"COLAMD\"``, ``\"MMD_ATA\"`` and "
-"``\"NATURAL\"``."
+"\\boldsymbol{A}`. Others are ``\"COLAMD\"``, ``\"MMD_ATA\"``, "
+"``\"NATURAL\"`` and ``\"ND\"``, a nested dissection ordering of the "
+"structure of :math:`\\boldsymbol{A}^T + \\boldsymbol{A}` (see Notes)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:11
+#: of felupe.solve._superlu.SuperLUSolver:13
 msgid ""
 "The threshold for the partial pivoting in the range ``[0, 1]``. The diagonal"
 " entry is taken as pivot if its absolute value is at least the threshold "
@@ -32199,7 +32401,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:18
+#: of felupe.solve._superlu.SuperLUSolver:20
 msgid ""
 "The relative perturbation of the zero diagonal entries of the matrix, e.g. "
 "of the pressure field of a saddle point problem, before the factorization "
@@ -32211,7 +32413,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:25
+#: of felupe.solve._superlu.SuperLUSolver:27
 msgid ""
 "A flag to use the symmetric mode of SuperLU, i.e. diagonal pivots are "
 "preferred and the elimination tree is based on the structure of "
@@ -32220,7 +32422,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:30
+#: of felupe.solve._superlu.SuperLUSolver:32
 msgid ""
 "The relaxation parameter of the supernodes, i.e. a subtree of the "
 "elimination tree with less columns than ``relax`` is taken as one (relaxed) "
@@ -32229,28 +32431,28 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:35
+#: of felupe.solve._superlu.SuperLUSolver:37
 msgid ""
 "The size of the panels, i.e. the number of consecutive columns of the matrix"
 " which are eliminated together. Default is 20 (the default of SuperLU)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:38
+#: of felupe.solve._superlu.SuperLUSolver:40
 msgid ""
 "Additional options of SuperLU, see :func:`scipy.sparse.linalg.splu`. Default"
 " is None."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:41
+#: of felupe.solve._superlu.SuperLUSolver:43
 msgid ""
 "A flag to improve the solution by iterative refinement, which re-uses the "
 "factors of the matrix. Default is True."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:44
+#: of felupe.solve._superlu.SuperLUSolver:46
 msgid ""
 "The tolerance of the normwise backward error of the solution. If None, the "
 "square root of the machine epsilon of the lowest precision of the matrix and"
@@ -32259,7 +32461,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:49
+#: of felupe.solve._superlu.SuperLUSolver:51
 msgid ""
 "The pivot threshold of a second factorization of the matrix, which is used "
 "if the backward error of the solution exceeds the tolerance or if the first "
@@ -32269,7 +32471,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:58
+#: of felupe.solve._superlu.SuperLUSolver:60
 msgid ""
 "The matrix is factorized by the supernodal LU decomposition of SuperLU [1]_ "
 "with the multiple minimum degree ordering [2]_ of the structure of "
@@ -32286,7 +32488,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:69
+#: of felupe.solve._superlu.SuperLUSolver:71
 msgid ""
 "Small relaxed supernodes (``relax=2``) are as fast as larger ones for meshes"
 " with linear cells and for meshes in 2d, but faster for meshes with "
@@ -32297,7 +32499,24 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:75
+#: of felupe.solve._superlu.SuperLUSolver:77
+msgid ""
+"For larger meshes in 3d, the nested dissection ordering "
+"(``permc_spec=\"ND\"``) reduces the fill-in and the time of the "
+"factorization, e.g. by a factor of about two for a cube with 25 hexahedrons "
+"per axis (43k equations) and by a factor of about three for a cube with "
+"tetrahedrons with midpoints (13 cells per axis, 43k equations). It is a "
+"symmetric permutation of the matrix, which is factorized with the natural "
+"ordering of the columns, see :func:`~felupe.solve.nested_dissection`. The "
+"ordering itself requires about one second for 43k equations. It is evaluated"
+" only once for each sparsity pattern of the matrix, i.e. it is re-used for "
+"all Newton-Raphson iterations with the same sparsity pattern. For small "
+"meshes and meshes in 2d, the default minimum degree ordering is usually "
+"faster."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
+#: of felupe.solve._superlu.SuperLUSolver:88
 msgid ""
 "By default, the diagonal entries are taken as pivots "
 "(``diag_pivot_thresh=0.0``), i.e. the fill-reducing ordering of the columns "
@@ -32309,7 +32528,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:81
+#: of felupe.solve._superlu.SuperLUSolver:94
 msgid ""
 "Without pivoting, the factorization is not guaranteed to be stable. Hence, "
 "the normwise backward error of the solution [3]_, [4]_ is evaluated, see Eq."
@@ -32318,7 +32537,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:86
+#: of felupe.solve._superlu.SuperLUSolver:99
 msgid ""
 "\\eta = \\frac{\n"
 "    \\| \\boldsymbol{b} - \\boldsymbol{A}\\ \\boldsymbol{x} \\|_\\infty\n"
@@ -32329,7 +32548,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:96
+#: of felupe.solve._superlu.SuperLUSolver:109
 msgid ""
 "If the backward error exceeds the tolerance, or if the first factorization "
 "fails, the matrix is factorized again with the pivot threshold "
@@ -32340,14 +32559,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:103
+#: of felupe.solve._superlu.SuperLUSolver:116
 msgid ""
 "\\boldsymbol{x} \\leftarrow \\boldsymbol{x} + (\\boldsymbol{L}\\boldsymbol{U})^{-1}\n"
 "    \\left( \\boldsymbol{b} - \\boldsymbol{A}\\ \\boldsymbol{x} \\right)"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:109
+#: of felupe.solve._superlu.SuperLUSolver:122
 msgid ""
 "However, SuperLU never takes a diagonal entry of zero as pivot, also not "
 "with ``diag_pivot_thresh=0.0``. Saddle point problems have zero diagonal "
@@ -32365,14 +32584,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:122
+#: of felupe.solve._superlu.SuperLUSolver:135
 msgid ""
 "\\tilde{A}_{ii} = -\\epsilon \\sum_{j,\\ A_{jj} \\ne 0}\n"
 "    \\frac{A_{ji}^2}{|A_{jj}|} \\qquad \\text{if} \\qquad A_{ii} = 0"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:128
+#: of felupe.solve._superlu.SuperLUSolver:141
 msgid ""
 "The perturbation is invariant to the scaling of the unknowns, e.g. by the "
 "units of the displacements and the pressure. Its negative sign is the sign "
@@ -32394,7 +32613,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:145
+#: of felupe.solve._superlu.SuperLUSolver:158
 msgid ""
 "The solution has the same shape as :func:`scipy.sparse.linalg.spsolve`, i.e."
 " a one-dimensional array for a right-hand side with the shape ``(n,)`` or "
@@ -32404,7 +32623,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:151
+#: of felupe.solve._superlu.SuperLUSolver:164
 msgid ""
 "Like :func:`scipy.sparse.linalg.spsolve`, an exactly singular matrix emits a"
 " :class:`~scipy.sparse.linalg.MatrixRankWarning` and returns NaN values, "
@@ -32416,7 +32635,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:160
+#: of felupe.solve._superlu.SuperLUSolver:173
 msgid ""
 "J. W. Demmel, S. C. Eisenstat, J. R. Gilbert, X. S. Li and J. W. H. Liu, \"A"
 " supernodal approach to sparse partial pivoting\", SIAM Journal on Matrix "
@@ -32425,7 +32644,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:164
+#: of felupe.solve._superlu.SuperLUSolver:177
 msgid ""
 "J. W. H. Liu, \"Modification of the minimum-degree algorithm by multiple "
 "elimination\", ACM Transactions on Mathematical Software, vol. 11, no. 2, "
@@ -32434,7 +32653,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:168
+#: of felupe.solve._superlu.SuperLUSolver:181
 msgid ""
 "J. L. Rigal and J. Gaches, \"On the compatibility of a given solution with "
 "the data of a linear system\", Journal of the ACM, vol. 14, no. 3, pp. "
@@ -32443,7 +32662,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:171
+#: of felupe.solve._superlu.SuperLUSolver:184
 msgid ""
 "N. J. Higham, Accuracy and Stability of Numerical Algorithms, 2nd ed. "
 "Philadelphia, PA: SIAM, 2002, chapters 7 and 12, doi: "
@@ -32451,7 +32670,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:174
+#: of felupe.solve._superlu.SuperLUSolver:187
 msgid ""
 "X. S. Li and J. W. Demmel, \"Making sparse Gaussian elimination scalable by "
 "static pivoting\", in Proceedings of the ACM/IEEE Conference on "
@@ -32460,7 +32679,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:178
+#: of felupe.solve._superlu.SuperLUSolver:191
 msgid ""
 "O. Schenk and K. Gärtner, \"On fast factorization pivoting methods for "
 "sparse symmetric indefinite systems\", Electronic Transactions on Numerical "
@@ -32468,7 +32687,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:181
+#: of felupe.solve._superlu.SuperLUSolver:194
 msgid ""
 "M. Benzi, G. H. Golub and J. Liesen, \"Numerical solution of saddle point "
 "problems\", Acta Numerica, vol. 14, pp. 1–137, 2005, doi: "
@@ -32476,7 +32695,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:184
+#: of felupe.solve._superlu.SuperLUSolver:197
 msgid ""
 "J. Demmel, Y. Hida, W. Kahan, X. S. Li, S. Mukherjee and E. J. Riedy, "
 "\"Error bounds from extra-precise iterative refinement\", ACM Transactions "
@@ -32485,53 +32704,35 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:212
+#: of felupe.solve._superlu.SuperLUSolver:225
 msgid ""
 "The previous default solver of FElupe is "
 ":func:`scipy.sparse.linalg.spsolve`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:220
+#: of felupe.solve._superlu.SuperLUSolver:233
 msgid ":py:obj:`scipy.sparse.linalg.splu`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:221
+#: of felupe.solve._superlu.SuperLUSolver:234
 msgid "Compute the LU decomposition of a sparse, square matrix."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:223
+#: of felupe.solve._superlu.SuperLUSolver:236
 msgid ":py:obj:`scipy.sparse.linalg.spsolve`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver:224
+#: of felupe.solve._superlu.SuperLUSolver:237
 msgid "Solve the sparse linear system Ax=b."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver.__call__:1
 msgid "Solve the linear equation system ``A x = b``."
-msgstr ""
-
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver.__call__:3
-msgid "The square matrix of the linear equation system."
-msgstr ""
-
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver.__call__:5
-msgid ""
-"The right-hand side(s) with the shape ``(n,)``, ``(n, 1)`` or ``(n, m)``."
-msgstr ""
-
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
-#: of felupe.solve._superlu.SuperLUSolver.__call__:8
-msgid ""
-"The solution with the shape ``(n,)`` for a single right-hand side or ``(n, "
-"m)`` for multiple right-hand sides."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
@@ -32555,7 +32756,73 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
 #: of felupe.solve._superlu.SuperLUSolver.factorize:10
-msgid "The LU decomposition with the method ``solve(b)``."
+msgid ""
+"The LU decomposition with the method ``solve(b)``. For "
+"``permc_spec=\"ND\"``, the LU decomposition of the reordered matrix is "
+"wrapped, i.e. only its method ``solve(b)`` is available."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:3
+msgid ""
+"The sparse square matrix. Only its structure is used, which is symmetrized."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:5
+msgid ""
+"The maximum number of rows of a subgraph which is not dissected any further."
+" Default is 64."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:8
+msgid ""
+"The number of landmarks (and breadth-first searches) per subgraph. Default "
+"is 16."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:11
+msgid ""
+"The minimum fraction of the rows of the smaller part of a dissected "
+"subgraph. Default is 0.3."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:14
+msgid ""
+"Rows with more entries than this factor times the median number of entries "
+"per row are ordered last, e.g. the center points of multi-point constraints."
+" Default is 10.0."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:19
+msgid ""
+"The permutation ``perm`` (new -> old), i.e. ``A[perm][:, perm]`` is the "
+"reordered matrix."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:25
+msgid ""
+"The graph of the symmetrized structure of the matrix is compressed, i.e. "
+"rows with the same structure (e.g. the components of a point) are one "
+"vertex. A connected graph is dissected recursively by a vertex separator "
+"into two parts. Both parts are ordered first, then the separator. The "
+"separator is the smallest (relative to the smaller part) of the boundaries "
+"of the level sets of breadth-first searches, which start from landmarks "
+"spread over the graph by farthest point sampling. The ordering uses only the"
+" structure of the matrix, i.e. no coordinates of the points."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
+#: of felupe.solve._nested_dissection.nested_dissection:35
+msgid ""
+"A. George, \"Nested dissection of a regular finite element mesh\", SIAM "
+"Journal on Numerical Analysis, vol. 10, no. 2, pp. 345–363, 1973, doi: "
+"`10.1137/0710032 <https://doi.org/10.1137/0710032>`_."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_save.pydocstring
@@ -32665,8 +32932,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.project:18
 msgid ""
-"A function for a sparse solver with signature ``x=solver(A, b)``. Default is"
-" :class:`~felupe.solve.SuperLUSolver`."
+"A function for a sparse solver with signature ``x=solver(A, b)``. If None "
+"(default), a new instance of :class:`~felupe.solve.FElupeSolver` is used."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
