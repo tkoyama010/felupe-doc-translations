@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 13:07+0000\n"
+"POT-Creation-Date: 2026-12-16 10:43+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -229,8 +229,8 @@ msgstr ""
 #: ../../felupe/docs/felupe/field.rst:27 ../../felupe/docs/felupe/math.rst:66
 #: ../../felupe/docs/felupe/mechanics.rst:77
 #: ../../felupe/docs/felupe/mesh.rst:64
-#: ../../felupe/docs/felupe/quadrature.rst:32
-#: ../../felupe/docs/felupe/region.rst:42
+#: ../../felupe/docs/felupe/quadrature.rst:36
+#: ../../felupe/docs/felupe/region.rst:48
 #: ../../felupe/docs/felupe/thermal.rst:28
 #: ../../felupe/docs/felupe/tools.rst:53 ../../felupe/docs/felupe/view.rst:35
 msgid "**Detailed API Reference**"
@@ -389,6 +389,12 @@ msgstr ""
 #: of felupe.dof._tools.partition:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
 #: of felupe.element._base.Element.view:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
+#: of felupe.element._lagrange.ArbitraryOrderLagrange.hessian:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
+#: of felupe.element._tetra.TetraMINI.hessian:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.TriangleMINI.hessian:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_base.pydocstring
 #: of felupe.field._base.Field.reload:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_container.pydocstring
@@ -498,8 +504,12 @@ msgstr ""
 #: of felupe.quadrature._sphere.BazantOh:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.Tetrahedron:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
+#: of felupe.quadrature._triangle.TriangleBoundary:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._region.Region.screenshot:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
@@ -783,6 +793,8 @@ msgstr ""
 #: of felupe.dof._loadcase.biaxial:51
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/dof/_loadcase.pydocstring
 #: of felupe.dof._loadcase.symmetry:21
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
+#: of felupe.element._base.Element:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.ConstantHexahedron:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
@@ -792,7 +804,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.TriQuadraticHexahedron:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:5
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_line.pydocstring
 #: of felupe.element._line.Line:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
@@ -808,13 +820,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.Tetra:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:5
+#: of felupe.element._tetra.TetraMINI:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.QuadraticTriangle:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.Triangle:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:4
+#: of felupe.element._triangle.TriangleMINI:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_vertex.pydocstring
 #: of felupe.element._vertex.Vertex:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
@@ -1032,8 +1044,12 @@ msgstr ""
 #: of felupe.quadrature._sphere.BazantOh:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.Tetrahedron:8
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:8
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
+#: of felupe.quadrature._triangle.TriangleBoundary:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:107
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
@@ -1423,7 +1439,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/dof/_tools.pydocstring
 #: of felupe.dof._tools.partition:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
-#: of felupe.element._base.Element:4
+#: of felupe.element._base.Element:23
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.ConstantHexahedron:16
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
@@ -1431,9 +1447,9 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.QuadraticHexahedron:16
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
-#: of felupe.element._hexahedron.TriQuadraticHexahedron:21
+#: of felupe.element._hexahedron.TriQuadraticHexahedron:23
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:76
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:95
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
 #: of felupe.element._quad.BiQuadraticQuad:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
@@ -1447,13 +1463,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.Tetra:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:22
+#: of felupe.element._tetra.TetraMINI:33
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.QuadraticTriangle:26
+#: of felupe.element._triangle.QuadraticTriangle:40
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.Triangle:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:20
+#: of felupe.element._triangle.TriangleMINI:31
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_base.pydocstring
 #: of felupe.field._base.Field:36
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_container.pydocstring
@@ -1752,8 +1768,12 @@ msgstr ""
 #: of felupe.quadrature._sphere.BazantOh:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.Tetrahedron:18
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:18
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
+#: of felupe.quadrature._triangle.TriangleBoundary:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
 #: of felupe.region._boundary.RegionBoundary:129
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_boundary.pydocstring
@@ -1781,17 +1801,29 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTetra:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTetraBoundary:4
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTriangle:4
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTriangleBoundary:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTetra:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
-#: of felupe.region._templates.RegionTetraMINI:4
+#: of felupe.region._templates.RegionTetraBoundary:4
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINI:7
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINIBoundary:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriQuadraticHexahedron:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangle:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
-#: of felupe.region._templates.RegionTriangleMINI:4
+#: of felupe.region._templates.RegionTriangleBoundary:4
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINI:7
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINIBoundary:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_felupe.pydocstring
 #: of felupe.solve._felupe.FElupeSolver:45
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_superlu.pydocstring
@@ -2638,6 +2670,8 @@ msgstr ""
 #: felupe.constitution.hyperelasticity._neo_hooke_nearly_incompressible.NeoHooke:126
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.QuadraticTetra:29
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.QuadraticTriangle:25
 msgid "with"
 msgstr ""
 
@@ -3071,7 +3105,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.QuadraticHexahedron:26
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
-#: of felupe.element._hexahedron.TriQuadraticHexahedron:31
+#: of felupe.element._hexahedron.TriQuadraticHexahedron:33
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_line.pydocstring
 #: of felupe.element._line.Line:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
@@ -3087,13 +3121,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.Tetra:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:32
+#: of felupe.element._tetra.TetraMINI:43
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.QuadraticTriangle:36
+#: of felupe.element._triangle.QuadraticTriangle:50
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.Triangle:29
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:30
+#: of felupe.element._triangle.TriangleMINI:41
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_multipoint/_constraint.pydocstring
 #: of felupe.mechanics._multipoint._constraint.MultiPointConstraint:267
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
@@ -8546,7 +8580,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/constitution/tensortrax/_hyperelastic.pydocstring
 #: of felupe.constitution.tensortrax._hyperelastic.Hyperelastic:29
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
-#: of felupe.element._base.Element:45
+#: of felupe.element._base.Element:64
 msgid ""
 "It is important to use only differentiable math-functions from "
 ":mod:`tensortrax.math`!"
@@ -14546,17 +14580,45 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
 #: of felupe.element._lagrange.ArbitraryOrderLagrange:1
 msgid ""
-"A n-dimensional Lagrange finite element (e.g. line, quad or hexahdron) of "
+"A n-dimensional Lagrange finite element (e.g. line, quad or hexahedron) of "
 "arbitrary order."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
 #: of felupe.element._base.Element:5
+msgid ""
+"The geometry of a cell is interpolated by the shape functions of the element"
+" and the coordinates of the points of the cell, i.e. the geometric gradient "
+"(Jacobian) of a :class:`~felupe.Region` is evaluated by"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
+#: of felupe.element._base.Element:9
+msgid ""
+"\\frac{\\partial \\boldsymbol{X}}{\\partial \\boldsymbol{r}} = \\sum_a\n"
+"    \\hat{\\boldsymbol{X}}_a \\otimes\n"
+"    \\frac{\\partial h_a}{\\partial \\boldsymbol{r}}"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
+#: of felupe.element._base.Element:15
+msgid ""
+"This requires interpolating shape functions, which sum up to one. An element"
+" with enriched (hierarchical) shape functions, e.g. the bubble of a MINI "
+"element, may define the optional attribute ``geometry_points`` with the "
+"indices of the points whose shape functions interpolate the geometry. The "
+"coefficients of the other shape functions are amplitudes and not "
+"coordinates, i.e. they are excluded from the sum above. By default, all "
+"points are used."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
+#: of felupe.element._base.Element:24
 msgid "This example shows how to implement a hexahedron element."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_base.pydocstring
-#: of felupe.element._base.Element:41
+#: of felupe.element._base.Element:60
 msgid ""
 "The gradient (and optionally the hessian) may be carried out using automatic"
 " differentiation."
@@ -14776,7 +14838,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.QuadraticHexahedron:27
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
-#: of felupe.element._hexahedron.TriQuadraticHexahedron:32
+#: of felupe.element._hexahedron.TriQuadraticHexahedron:34
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_line.pydocstring
 #: of felupe.element._line.Line:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
@@ -14792,13 +14854,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.Tetra:31
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:33
+#: of felupe.element._tetra.TetraMINI:44
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.QuadraticTriangle:37
+#: of felupe.element._triangle.QuadraticTriangle:51
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.Triangle:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:31
+#: of felupe.element._triangle.TriangleMINI:42
 msgid ""
 "W. Schroeder, K. Martin and B. Lorensen. The Visualization Toolkit, 4th ed. "
 "Kitware, 2006. ISBN: 978-1-930934-19-1."
@@ -14833,7 +14895,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
 #: of felupe.element._quad.QuadraticQuad:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:7
+#: of felupe.element._triangle.TriangleMINI:18
 msgid ""
 "The shape functions :math:`\\boldsymbol{h}` are given in terms of the "
 "coordinates :math:`(r,s)`."
@@ -14899,6 +14961,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
 #: of felupe.element._quad.QuadraticQuad.hessian:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.QuadraticTriangle.hessian:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.Triangle.hessian:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.TriangleMINI.hessian:1
@@ -14919,13 +14983,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.QuadraticHexahedron:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
-#: of felupe.element._hexahedron.TriQuadraticHexahedron:17
+#: of felupe.element._hexahedron.TriQuadraticHexahedron:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.QuadraticTetra:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.Tetra:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:8
+#: of felupe.element._tetra.TetraMINI:19
 msgid ""
 "The shape functions :math:`\\boldsymbol{h}` are given in terms of the "
 "coordinates :math:`(r,s,t)`."
@@ -14995,7 +15059,11 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.Hexahedron.hessian:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
+#: of felupe.element._hexahedron.QuadraticHexahedron.hessian:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_hexahedron.pydocstring
 #: of felupe.element._hexahedron.TriQuadraticHexahedron.hessian:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
+#: of felupe.element._tetra.QuadraticTetra.hessian:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.Tetra.hessian:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
@@ -15033,7 +15101,7 @@ msgstr ""
 "    \\end{bmatrix}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.QuadraticTriangle:39
+#: of felupe.element._triangle.QuadraticTriangle:53
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
 #: of felupe.element._triangle.Triangle:32
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
@@ -15109,12 +15177,13 @@ msgid ""
 "followed by twelve midedge points (8-19); followed by 6 mid-face points "
 "(20-25) and the last point (26) is the mid-volume point. Note that these "
 "mid-edge points correspond to the edges defined by (0,1), (1,2), (2,3), "
-"(3,0), (4,5), (5,6), (6,7), (7,4), (0,4), (1,5), (2,6), (3,7). The mid-"
-"surface points lie on the faces defined by (first edge point id's, than mid-"
-"edge point id's): (0,1,5,4;8,17,12,16), (1,2,6,5;9,18,13,17), "
-"(2,3,7,6,10,19,14,18), (3,0,4,7;11,16,15,19), (0,1,2,3;8,9,10,11), "
-"(4,5,6,7;12,13,14,15). The last point lies in the center (0,1,2,3,4,5,6,7). "
-"[1]"
+"(3,0), (4,5), (5,6), (6,7), (7,4), (0,4), (1,5), (2,6), (3,7). The mid-face "
+"points lie on the faces :math:`r=-1`, :math:`r=1`, :math:`s=-1`, "
+":math:`s=1`, :math:`t=-1` and :math:`t=1`, which are defined by (first the "
+"corner point ids, then the mid-edge point ids): (0,3,7,4;11,19,15,16), "
+"(1,2,6,5;9,18,13,17), (0,1,5,4;8,17,12,16), (3,2,6,7;10,18,14,19), "
+"(0,1,2,3;8,9,10,11), (4,5,6,7;12,13,14,15). The last point lies in the "
+"center (0,1,2,3,4,5,6,7). [1]"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_quad.pydocstring
@@ -15145,22 +15214,33 @@ msgstr ""
 #: of felupe.element._triangle.QuadraticTriangle:14
 msgid ""
 "\\boldsymbol{h}(r,s) = \\begin{bmatrix}\n"
-"        1-r-s \\\\\n"
-"        r \\\\\n"
-"        s \\\\\n"
-"        4 r (1-r-s) \\\\\n"
-"        4 r s \\\\\n"
-"        4 s (1-r-s)\n"
+"        t_1 (2 t_1 - 1) \\\\\n"
+"        t_2 (2 t_2 - 1) \\\\\n"
+"        t_3 (2 t_3 - 1) \\\\\n"
+"        4 t_1 t_2 \\\\\n"
+"        4 t_2 t_3 \\\\\n"
+"        4 t_3 t_1\n"
 "    \\end{bmatrix}"
 msgstr ""
-"\\boldsymbol{h}(r,s) = \\begin{bmatrix}\n"
-"        1-r-s \\\\\n"
-"        r \\\\\n"
-"        s \\\\\n"
-"        4 r (1-r-s) \\\\\n"
-"        4 r s \\\\\n"
-"        4 s (1-r-s)\n"
-"    \\end{bmatrix}"
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.QuadraticTriangle:27
+msgid ""
+"t_1 &= 1 - r - s\n"
+"\n"
+"t_2 &= r\n"
+"\n"
+"t_3 &= s"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.QuadraticTriangle:35
+msgid ""
+"The shape functions of the vertices are evaluated by the linear shape "
+"functions :math:`t_i`, which are corrected by the halves of the shape "
+"functions of the two adjacent mid-edge points, e.g. :math:`h_1 = t_1 - (h_4 "
+"+ h_6) / 2`."
+msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
 #: of felupe.element._tetra.QuadraticTetra:5
@@ -15221,79 +15301,123 @@ msgstr ""
 "t_4 &= t"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:5
-msgid "The MINI triangle element is defined by four points (0-3). [1]"
+#: of felupe.element._triangle.TriangleMINI:3
+msgid ""
+"The multiplier :math:`a` of the shape function of the bubble (default is "
+"27.0). The default value normalizes the bubble, i.e. it is one at the bubble"
+" point (the centroid). The results don't depend on the multiplier, only the "
+"values of a field at the bubble points, which are scaled by :math:`1 / a`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
-#: of felupe.element._triangle.TriangleMINI:10
+#: of felupe.element._triangle.TriangleMINI:11
+msgid "The MINI triangle element is defined by four points (0-3). [1]"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
+#: of felupe.element._tetra.TetraMINI:14
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.TriangleMINI:13
+msgid ""
+"The geometry is interpolated by the linear shape functions only, see the "
+"attribute ``geometry_points``. The bubble is an enrichment, i.e. the "
+"coefficient of its shape function is an amplitude and not a coordinate. For "
+"the default (normalized) bubble, the coefficient is the value of the bubble "
+"at the bubble point."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_triangle.pydocstring
+#: of felupe.element._triangle.TriangleMINI:21
 msgid ""
 "\\boldsymbol{h}(r,s) = \\begin{bmatrix}\n"
 "        1-r-s \\\\\n"
 "        r \\\\\n"
 "        s \\\\\n"
-"        r s (1-r-s)\n"
+"        a\\ r s (1-r-s)\n"
 "    \\end{bmatrix}"
 msgstr ""
-"\\boldsymbol{h}(r,s) = \\begin{bmatrix}\n"
-"        1-r-s \\\\\n"
-"        r \\\\\n"
-"        s \\\\\n"
-"        r s (1-r-s)\n"
-"    \\end{bmatrix}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:6
+#: of felupe.element._tetra.TetraMINI:4
+msgid ""
+"The multiplier :math:`a` of the shape function of the bubble (default is "
+"256.0). The default value normalizes the bubble, i.e. it is one at the "
+"bubble point (the centroid). The results don't depend on the multiplier, "
+"only the values of a field at the bubble points, which are scaled by "
+":math:`1 / a`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
+#: of felupe.element._tetra.TetraMINI:12
 msgid "The MINI tetrahedron element is defined by five points (0-4). [1]"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_tetra.pydocstring
-#: of felupe.element._tetra.TetraMINI:11
+#: of felupe.element._tetra.TetraMINI:22
 msgid ""
 "\\boldsymbol{h}(r,s,t) = \\begin{bmatrix}\n"
 "        1-r-s-t \\\\\n"
 "        r \\\\\n"
 "        s \\\\\n"
 "        t \\\\\n"
-"        r s t (1-r-s-t)\n"
+"        a\\ r s t (1-r-s-t)\n"
 "    \\end{bmatrix}"
 msgstr ""
-"\\boldsymbol{h}(r,s,t) = \\begin{bmatrix}\n"
-"        1-r-s-t \\\\\n"
-"        r \\\\\n"
-"        s \\\\\n"
-"        t \\\\\n"
-"        r s t (1-r-s-t)\n"
-"    \\end{bmatrix}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:6
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:4
+msgid ""
+"The polynomial order of the shape functions per axis, i.e. there are ``order"
+" + 1`` points per axis."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:7
+msgid "The dimension of the element: 1 (line), 2 (quad) or 3 (hexahedron)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:9
+msgid ""
+"The interval of the natural coordinates per axis (default is ``(-1, 1)``)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:11
+msgid ""
+"A flag to permute the points (and the shape functions) to the VTK-ordering "
+"of Lagrange cells, i.e. vertices, edges, faces and the volume (default is "
+"True). If False, the points are ordered in a grid with the first axis as the"
+" fastest varying axis."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:19
 msgid "**Polynomial shape functions**"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:8
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:21
 msgid ""
 "The basis function vector is generated with row-stacking of the individual "
 "lagrange polynomials. Each polynomial defined in the interval :math:`[-1,1]`"
 " is a function of the parameter :math:`r`. The curve parameters matrix "
-":math:`\\boldsymbol{A}` is of symmetric shape due to the fact that for each "
-"evaluation point :math:`r_j` exactly one basis function :math:`h_j(r)` is "
-"needed."
+":math:`\\boldsymbol{A}` is square due to the fact that for each evaluation "
+"point :math:`r_j` exactly one basis function :math:`h_j(r)` is needed."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:14
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:27
 msgid "\\boldsymbol{h}(r) = \\boldsymbol{A}^T \\boldsymbol{r}(r)"
 msgstr "\\boldsymbol{h}(r) = \\boldsymbol{A}^T \\boldsymbol{r}(r)"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:18
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:31
 msgid "**Curve parameter matrix**"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:20
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:33
 msgid ""
 "The evaluation of the curve parameter matrix :math:`\\boldsymbol{A}` is "
 "carried out by boundary conditions. Each shape function :math:`h_i` has to "
@@ -15302,7 +15426,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:25
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:38
 msgid ""
 "\\boldsymbol{A}^T \\boldsymbol{R} &=\n"
 "    \\boldsymbol{I} \\qquad \\text{with} \\qquad \\boldsymbol{R} =\n"
@@ -15319,24 +15443,33 @@ msgstr ""
 "\\boldsymbol{A}^T &= \\boldsymbol{R}^{-1}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:34
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:48
+msgid ""
+"The points are equidistant. The condition number of :math:`\\boldsymbol{R}` "
+"increases rapidly with the order, e.g. about :math:`10^7` for order 8 and "
+":math:`10^{10}` for order 10, i.e. the shape functions lose accuracy for "
+"high orders."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:53
 msgid "**Interpolation and partial derivatives**"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:36
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:55
 msgid ""
 "The approximation of nodal unknowns :math:`\\hat{\\boldsymbol{u}}` as a "
 "function of the parameter :math:`r` is evaluated as"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:39
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:58
 msgid "\\boldsymbol{u}(r) \\approx \\hat{\\boldsymbol{u}}^T \\boldsymbol{h}(r)"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:43
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:62
 msgid ""
 "For the calculation of the partial derivative of the interpolation field "
 "w.r.t. the parameter :math:`r` a simple shift of the entries of the "
@@ -15346,7 +15479,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:48
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:67
 msgid ""
 "\\frac{\\partial \\boldsymbol{u}(r)}{\\partial r} &\\approx\n"
 "    \\hat{\\boldsymbol{u}}^T \\frac{\\partial \\boldsymbol{h}(r)}{\\partial r}\n"
@@ -15365,12 +15498,12 @@ msgstr ""
 "    \\text{for} \\qquad  i=(1 \\dots p)"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:60
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:79
 msgid "n-dimensional shape functions"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:62
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:81
 msgid ""
 "Multi-dimensional shape function matrices :math:`\\boldsymbol{H}_{2D}, "
 "\\boldsymbol{H}_{3D}` are simply evaluated as dyadic (outer) vector products"
@@ -15380,7 +15513,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/element/_lagrange.pydocstring
-#: of felupe.element._lagrange.ArbitraryOrderLagrange:68
+#: of felupe.element._lagrange.ArbitraryOrderLagrange:87
 msgid ""
 "\\boldsymbol{H}_{2D}(r,s) &= \\boldsymbol{h}(r) \\otimes \\boldsymbol{h}(s)\n"
 "\n"
@@ -29780,11 +29913,11 @@ msgstr ""
 msgid "**Triangles and Tetrahedrons**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/quadrature.rst:25:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
 msgid ":py:obj:`quadrature.Triangle <felupe.quadrature.Triangle>`\\ \\(order\\)"
 msgstr ":py:obj:`quadrature.Triangle <felupe.quadrature.Triangle>`\\ \\(order\\)"
 
-#: ../../felupe/docs/felupe/quadrature.rst:25:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:1
 msgid ""
@@ -29792,7 +29925,21 @@ msgid ""
 "interval :math:`[0, 1]`."
 msgstr ""
 
-#: ../../felupe/docs/felupe/quadrature.rst:25:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
+msgid ""
+":py:obj:`quadrature.TriangleBoundary <felupe.quadrature.TriangleBoundary>`\\"
+" \\(order\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
+#: of felupe.quadrature._triangle.TriangleBoundary:1
+msgid ""
+"A quadrature scheme suitable for the edges of Triangles of arbitrary order "
+"on the interval :math:`[0, 1]`."
+msgstr ""
+
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
 msgid ""
 ":py:obj:`quadrature.Tetrahedron <felupe.quadrature.Tetrahedron>`\\ "
 "\\(order\\)"
@@ -29800,7 +29947,7 @@ msgstr ""
 ":py:obj:`quadrature.Tetrahedron <felupe.quadrature.Tetrahedron>`\\ "
 "\\(order\\)"
 
-#: ../../felupe/docs/felupe/quadrature.rst:25:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.Tetrahedron:1
 msgid ""
@@ -29808,23 +29955,48 @@ msgid ""
 "interval :math:`[0, 1]`."
 msgstr ""
 
-#: ../../felupe/docs/felupe/quadrature.rst:25:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
+msgid ""
+":py:obj:`quadrature.TetrahedronBoundary "
+"<felupe.quadrature.TetrahedronBoundary>`\\ \\(order\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:1
+msgid ""
+"A quadrature scheme suitable for the faces of Tetrahedrons of order 1, 2, 3 "
+"or 5 on the interval :math:`[0, 1]`."
+msgstr ""
+
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
 msgid ":py:obj:`TriangleQuadrature <felupe.TriangleQuadrature>`"
 msgstr ""
 
-#: ../../felupe/docs/felupe/quadrature.rst:25:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
+msgid ""
+":py:obj:`TriangleBoundaryQuadrature <felupe.TriangleBoundaryQuadrature>`"
+msgstr ""
+
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
 msgid ":py:obj:`TetrahedronQuadrature <felupe.TetrahedronQuadrature>`"
 msgstr ""
 
-#: ../../felupe/docs/felupe/quadrature.rst:26
+#: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
+msgid ""
+":py:obj:`TetrahedronBoundaryQuadrature "
+"<felupe.TetrahedronBoundaryQuadrature>`"
+msgstr ""
+
+#: ../../felupe/docs/felupe/quadrature.rst:30
 msgid "**Sphere**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/quadrature.rst:31:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:35:<autosummary>:1
 msgid ":py:obj:`BazantOh <felupe.BazantOh>`\\ \\(\\[n\\]\\)"
 msgstr ":py:obj:`BazantOh <felupe.BazantOh>`\\ \\(\\[n\\]\\)"
 
-#: ../../felupe/docs/felupe/quadrature.rst:31:<autosummary>:1
+#: ../../felupe/docs/felupe/quadrature.rst:35:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
 #: of felupe.quadrature._sphere.BazantOh:1
 msgid ""
@@ -29998,6 +30170,8 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.Tetrahedron:4
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:4
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:4
 msgid "The order of the quadrature scheme."
@@ -30029,6 +30203,40 @@ msgstr ""
 msgid ""
 "with quadrature points :math:`x_q` and corresponding weights :math:`w_q` "
 "[1]_."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
+#: of felupe.quadrature._triangle.TriangleBoundary:4
+msgid ""
+"The order of the quadrature scheme. Polynomials up to this degree are "
+"integrated exactly."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
+#: of felupe.quadrature._triangle.TriangleBoundary:10
+msgid ""
+"The quadrature points of a one-dimensional :class:`~felupe.GaussLegendre` "
+"scheme with ``order // 2 + 1`` sample points are mapped to the interval "
+":math:`[0, 1]` and projected onto the first edge of a triangle, i.e. "
+":math:`s=0`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:9
+msgid ""
+"The quadrature points of a :class:`~felupe.quadrature.Triangle` are "
+"projected onto the first face of a tetrahedron, i.e. :math:`t=0`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.TetrahedronBoundary:12
+msgid ""
+"The scheme of order 3 has a negative weight, i.e. the differential areas "
+"``dV`` of a boundary region are negative at this quadrature point (the "
+"normal vectors point outwards). This is valid for smooth integrands, like "
+"pressures, but not for one-sided integrands, which are evaluated at the "
+"quadrature points, like the forces and stiffnesses of a penalty-based "
+"contact."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
@@ -30099,6 +30307,18 @@ msgstr ""
 #: of felupe.region._templates.RegionHexahedronBoundary:26
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadBoundary:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTetraBoundary:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTriangleBoundary:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraBoundary:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINIBoundary:29
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleBoundary:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINIBoundary:29
 msgid ""
 "A numeric boundary-region as a combination of a mesh, an element and a "
 "numeric integration scheme (quadrature rule)."
@@ -30118,11 +30338,11 @@ msgstr ""
 msgid "**Templates**"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ":py:obj:`RegionQuad <felupe.RegionQuad>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 msgstr ":py:obj:`RegionQuad <felupe.RegionQuad>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuad:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
@@ -30130,7 +30350,7 @@ msgstr ":py:obj:`RegionQuad <felupe.RegionQuad>`\\ \\(mesh\\[\\, quadrature\\, g
 msgid "A region with a quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionHexahedron <felupe.RegionHexahedron>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -30138,13 +30358,13 @@ msgstr ""
 ":py:obj:`RegionHexahedron <felupe.RegionHexahedron>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionHexahedron:1
 msgid "A region with a hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTriangle <felupe.RegionTriangle>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -30152,23 +30372,23 @@ msgstr ""
 ":py:obj:`RegionTriangle <felupe.RegionTriangle>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangle:1
 msgid "A region with a triangle element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ":py:obj:`RegionTetra <felupe.RegionTetra>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 msgstr ":py:obj:`RegionTetra <felupe.RegionTetra>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTetra:1
 msgid "A region with a tetra element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionConstantQuad <felupe.RegionConstantQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -30176,13 +30396,13 @@ msgstr ""
 ":py:obj:`RegionConstantQuad <felupe.RegionConstantQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionConstantQuad:1
 msgid "A region with a constant quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionConstantHexahedron <felupe.RegionConstantHexahedron>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
@@ -30190,13 +30410,13 @@ msgstr ""
 ":py:obj:`RegionConstantHexahedron <felupe.RegionConstantHexahedron>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionConstantHexahedron:1
 msgid "A region with a constant hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticQuad <felupe.RegionQuadraticQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
@@ -30204,13 +30424,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticQuad <felupe.RegionQuadraticQuad>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticQuad:1
 msgid "A region with a (serendipity) quadratic quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticHexahedron <felupe.RegionQuadraticHexahedron>`\\ "
 "\\(mesh\\[\\, ...\\]\\)"
@@ -30218,13 +30438,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticHexahedron <felupe.RegionQuadraticHexahedron>`\\ "
 "\\(mesh\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticHexahedron:1
 msgid "A region with a (serendipity) quadratic hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticTriangle <felupe.RegionQuadraticTriangle>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
@@ -30232,13 +30452,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticTriangle <felupe.RegionQuadraticTriangle>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTriangle:1
 msgid "A region with a quadratic triangle element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadraticTetra <felupe.RegionQuadraticTetra>`\\ \\(mesh\\[\\,"
 " quadrature\\, grad\\]\\)"
@@ -30246,13 +30466,13 @@ msgstr ""
 ":py:obj:`RegionQuadraticTetra <felupe.RegionQuadraticTetra>`\\ \\(mesh\\[\\,"
 " quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTetra:1
 msgid "A region with a quadratic tetra element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionBiQuadraticQuad <felupe.RegionBiQuadraticQuad>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
@@ -30260,13 +30480,13 @@ msgstr ""
 ":py:obj:`RegionBiQuadraticQuad <felupe.RegionBiQuadraticQuad>`\\ "
 "\\(mesh\\[\\, quadrature\\, grad\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionBiQuadraticQuad:1
 msgid "A region with a bi-quadratic (Lagrange) quad element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTriQuadraticHexahedron "
 "<felupe.RegionTriQuadraticHexahedron>`\\ \\(mesh\\[\\, ...\\]\\)"
@@ -30274,13 +30494,13 @@ msgstr ""
 ":py:obj:`RegionTriQuadraticHexahedron "
 "<felupe.RegionTriQuadraticHexahedron>`\\ \\(mesh\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriQuadraticHexahedron:1
 msgid "A region with a tri-quadratic (Lagrange) hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTriangleMINI <felupe.RegionTriangleMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
@@ -30288,13 +30508,13 @@ msgstr ""
 ":py:obj:`RegionTriangleMINI <felupe.RegionTriangleMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangleMINI:1
 msgid "A region with a triangle-MINI element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionTetraMINI <felupe.RegionTetraMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
@@ -30302,13 +30522,13 @@ msgstr ""
 ":py:obj:`RegionTetraMINI <felupe.RegionTetraMINI>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTetraMINI:1
 msgid "A region with a tetra-MINI element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionLagrange <felupe.RegionLagrange>`\\ \\(mesh\\, order\\, "
 "dim\\[\\, ...\\]\\)"
@@ -30316,13 +30536,13 @@ msgstr ""
 ":py:obj:`RegionLagrange <felupe.RegionLagrange>`\\ \\(mesh\\, order\\, "
 "dim\\[\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionLagrange:1
 msgid "A region with an arbitrary order Lagrange element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionQuadBoundary <felupe.RegionQuadBoundary>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
@@ -30330,7 +30550,7 @@ msgstr ""
 ":py:obj:`RegionQuadBoundary <felupe.RegionQuadBoundary>`\\ \\(mesh\\[\\, "
 "quadrature\\, grad\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionHexahedronBoundary <felupe.RegionHexahedronBoundary>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
@@ -30338,29 +30558,101 @@ msgstr ""
 ":py:obj:`RegionHexahedronBoundary <felupe.RegionHexahedronBoundary>`\\ "
 "\\(mesh\\[\\, quadrature\\, ...\\]\\)"
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionHexahedronBoundary:1
 msgid "A boundary region with a hexahedron element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+msgid ""
+":py:obj:`RegionTriangleBoundary <felupe.RegionTriangleBoundary>`\\ "
+"\\(mesh\\[\\, quadrature\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleBoundary:1
+msgid "A boundary region with a triangle element."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+msgid ""
+":py:obj:`RegionQuadraticTriangleBoundary "
+"<felupe.RegionQuadraticTriangleBoundary>`\\ \\(mesh\\[\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTriangleBoundary:1
+msgid "A boundary region with a quadratic triangle element."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+msgid ""
+":py:obj:`RegionTetraBoundary <felupe.RegionTetraBoundary>`\\ \\(mesh\\[\\, "
+"quadrature\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraBoundary:1
+msgid "A boundary region with a tetra element."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+msgid ""
+":py:obj:`RegionQuadraticTetraBoundary "
+"<felupe.RegionQuadraticTetraBoundary>`\\ \\(mesh\\[\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTetraBoundary:1
+msgid "A boundary region with a quadratic tetra element."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+msgid ""
+":py:obj:`RegionTriangleMINIBoundary <felupe.RegionTriangleMINIBoundary>`\\ "
+"\\(mesh\\[\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINIBoundary:1
+msgid "A boundary region with a triangle-MINI element."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+msgid ""
+":py:obj:`RegionTetraMINIBoundary <felupe.RegionTetraMINIBoundary>`\\ "
+"\\(mesh\\[\\, quadrature\\, ...\\]\\)"
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINIBoundary:1
+msgid "A boundary region with a tetra-MINI element."
+msgstr ""
+
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ""
 ":py:obj:`RegionVertex <felupe.RegionVertex>`\\ \\(mesh\\[\\, quadrature\\, "
 "grad\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionVertex:1
 msgid "A region with a vertex element."
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 msgid ":py:obj:`RegionTruss <felupe.RegionTruss>`\\ \\(mesh\\[\\, quadrature\\, grad\\]\\)"
 msgstr ""
 
-#: ../../felupe/docs/felupe/region.rst:41:<autosummary>:1
+#: ../../felupe/docs/felupe/region.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTruss:1
 msgid "A region with a truss element."
@@ -30981,17 +31273,29 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTetra:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTetraBoundary:5
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadraticTriangle:5
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTriangleBoundary:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTetra:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
-#: of felupe.region._templates.RegionTetraMINI:5
+#: of felupe.region._templates.RegionTetraBoundary:5
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINI:8
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINIBoundary:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriQuadraticHexahedron:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionTriangle:5
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
-#: of felupe.region._templates.RegionTriangleMINI:5
+#: of felupe.region._templates.RegionTriangleBoundary:5
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINI:8
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINIBoundary:8
 msgid "Plot the element with its point-ids and the applied quadrature rule."
 msgstr ""
 
@@ -30999,6 +31303,18 @@ msgstr ""
 #: of felupe.region._templates.RegionHexahedronBoundary:25
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
 #: of felupe.region._templates.RegionQuadBoundary:25
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTetraBoundary:25
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionQuadraticTriangleBoundary:25
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraBoundary:25
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINIBoundary:28
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleBoundary:25
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINIBoundary:28
 msgid ":py:obj:`felupe.RegionBoundary`"
 msgstr ""
 
@@ -31009,6 +31325,24 @@ msgid ""
 "class attributes, which are also available without a region. ``Element`` is "
 "the class of the element and ``Quadrature`` returns a new instance of the "
 "default quadrature, which is used if ``quadrature=None``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINI:3
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTriangleMINIBoundary:3
+msgid ""
+"The multiplier of the bubble ``bubble_multiplier`` defaults to the one of "
+"the element (the normalized bubble), see :class:`~felupe.TriangleMINI`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINI:3
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/region/_templates.pydocstring
+#: of felupe.region._templates.RegionTetraMINIBoundary:3
+msgid ""
+"The multiplier of the bubble ``bubble_multiplier`` defaults to the one of "
+"the element (the normalized bubble), see :class:`~felupe.TetraMINI`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/_orient.pydocstring
