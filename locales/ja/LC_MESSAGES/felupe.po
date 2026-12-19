@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 10:43+0000\n"
+"POT-Creation-Date: 2026-12-19 03:19+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -95,7 +95,7 @@ msgstr ""
 
 #: ../../felupe/docs/felupe/assembly.rst:31:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:111
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:115
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_cartesian.pydocstring
 #: of felupe.assembly._cartesian.IntegralFormCartesian:69
 msgid ""
@@ -951,7 +951,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_cauchy_stress.pydocstring
 #: of felupe.mechanics._solidbody_cauchy_stress.SolidBodyCauchyStress:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
-#: of felupe.mechanics._solidbody_force.SolidBodyForce:14
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
 #: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:45
@@ -1593,7 +1593,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_cauchy_stress.pydocstring
 #: of felupe.mechanics._solidbody_cauchy_stress.SolidBodyCauchyStress:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
-#: of felupe.mechanics._solidbody_force.SolidBodyForce:21
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:31
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
 #: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:282
@@ -1983,14 +1983,14 @@ msgid ":py:obj:`felupe.assembly.IntegralFormAxisymmetric`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:113
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:117
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_integral.pydocstring
 #: of felupe.assembly._integral.IntegralForm:159
 msgid ":py:obj:`felupe.assembly.IntegralFormCartesian`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:114
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:118
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_integral.pydocstring
 #: of felupe.assembly._integral.IntegralForm:160
 msgid "Single-field integral form."
@@ -2474,7 +2474,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:110
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:114
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_cartesian.pydocstring
 #: of felupe.assembly._cartesian.IntegralFormCartesian:68
 msgid ":py:obj:`felupe.IntegralForm`"
@@ -2579,25 +2579,33 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
 #: of felupe.assembly._axi.IntegralFormAxisymmetric:56
 msgid ""
+"The displacements are in-plane, :math:`\\delta u_\\varphi = 0`, i.e. the "
+"values of a function without gradients are given in-plane (an out-of-plane "
+"component is ignored)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:60
+msgid ""
 "The differential volume is further expressed as a product of the "
 "differential in-plane area and the differential arc length. The arc length "
 "integral is finally pre-evaluated."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:60
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:64
 msgid "\\int_V dV = \\int_{\\varphi=0}^{2\\pi} \\int_A R\\ dA\\ d\\varphi = 2\\pi \\int_A R\\ dA"
 msgstr "\\int_V dV = \\int_{\\varphi=0}^{2\\pi} \\int_A R\\ dA\\ d\\varphi = 2\\pi \\int_A R\\ dA"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:64
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:68
 msgid ""
 "Inserting the differential volume integral into the expression of internal "
 "virtual work, this leads to:"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:67
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:71
 msgid ""
 "-\\delta W_{int} = 2\\pi \\int_A \\boldsymbol{P}_{(2D)}\n"
 "    : \\delta \\boldsymbol{F}_{(2D)} \\ R \\ dA\n"
@@ -2608,13 +2616,13 @@ msgstr ""
 "    + 2\\pi \\int_A P_{33} : \\delta u_r \\ dA"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:73
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:77
 msgid ""
 "A Linearization of the internal virtual work expression gives four terms."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:75
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:79
 msgid ""
 "-\\Delta \\delta W_{int} &= \\Delta_{(2D)} \\delta_{(2D)} W_{int}\n"
 "    + \\Delta_{33} \\delta_{(2D)} W_{int} + \\Delta_{(2D)} \\delta_{33} W_{int}\n"
@@ -2651,7 +2659,7 @@ msgstr ""
 "    \\delta u_r : \\frac{\\mathbb{A}_{33,33}}{R} : \\Delta u_r \\ dA"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:94
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:98
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/expression/_decorator.pydocstring
 #: of felupe.assembly.expression._decorator.FormExpressionDecorator:79
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/constitution/_mixed.pydocstring
@@ -2676,7 +2684,7 @@ msgid "with"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/assembly/_axi.pydocstring
-#: of felupe.assembly._axi.IntegralFormAxisymmetric:96
+#: of felupe.assembly._axi.IntegralFormAxisymmetric:100
 msgid ""
 "\\mathbb{A}_{(2D)~(2D)} &= \\frac{\n"
 "    \\partial \\psi}{\\partial \\boldsymbol{F}_{(2D)}~\\partial \\boldsymbol{F}_{(2D)}\n"
@@ -19623,7 +19631,7 @@ msgstr ""
 #: ../../felupe/docs/felupe/mechanics.rst:18:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
 #: of felupe.mechanics._solidbody_force.SolidBodyForce:1
-msgid "A body force on a solid body."
+msgid "A body force on a solid body, or a surface load on a boundary."
 msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:18:<autosummary>:1
@@ -20921,17 +20929,15 @@ msgstr ""
 msgid ":py:obj:`felupe.SolidBodyNearlyIncompressible.checkpoint`"
 msgstr ""
 
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_cauchy_stress.pydocstring
-#: of felupe.mechanics._solidbody_cauchy_stress.SolidBodyCauchyStress:3
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
 #: of felupe.mechanics._solidbody_force.SolidBodyForce:3
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_pressure.pydocstring
-#: of felupe.mechanics._solidbody_pressure.SolidBodyPressure:3
-msgid "A field container with fields created on a boundary region."
+msgid ""
+"A field container with fields created on a region, or on a boundary region "
+"for a surface load."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
-#: of felupe.mechanics._solidbody_force.SolidBodyForce:5
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:6
 msgid ""
 "The prescribed values (e.g. gravity :math:`\\boldsymbol{g}`). Default is "
 "None. If None, the values are set to zero (the dimension is derived from the"
@@ -20939,20 +20945,35 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
-#: of felupe.mechanics._solidbody_force.SolidBodyForce:9
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:10
 msgid ""
 "An optional scale factor for the values, e.g. density :math:`\\rho` of the "
 "solid body. Default is 1.0."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
-#: of felupe.mechanics._solidbody_force.SolidBodyForce:15
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:16
 msgid ""
 "\\delta W_{ext} = \\int_V\n"
 "    \\delta \\boldsymbol{u} \\cdot \\rho \\boldsymbol{g} \\ dV"
 msgstr ""
 "\\delta W_{ext} = \\int_V\n"
 "    \\delta \\boldsymbol{u} \\cdot \\rho \\boldsymbol{g} \\ dV"
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:21
+msgid ""
+"On a field of a boundary region, the values are a surface load "
+":math:`\\boldsymbol{t}` per undeformed area (a dead load, its total force is"
+" :math:`\\boldsymbol{t} A`)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
+#: of felupe.mechanics._solidbody_force.SolidBodyForce:25
+msgid ""
+"\\delta W_{ext} = \\int_{\\partial V}\n"
+"    \\delta \\boldsymbol{u} \\cdot \\boldsymbol{t} \\ dA"
+msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:0
 #: ../../felupe/docs/felupe/thermal.rst:0
@@ -20972,6 +20993,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
 #: of felupe.mechanics._solidbody_force.SolidBodyForce.update:3
 msgid "The new prescribed values, e.g. gravity :math:`\\boldsymbol{g}`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_cauchy_stress.pydocstring
+#: of felupe.mechanics._solidbody_cauchy_stress.SolidBodyCauchyStress:3
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_pressure.pydocstring
+#: of felupe.mechanics._solidbody_pressure.SolidBodyPressure:3
+msgid "A field container with fields created on a boundary region."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_pressure.pydocstring
