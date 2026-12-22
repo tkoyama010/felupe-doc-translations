@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 13:07+0000\n"
+"POT-Creation-Date: 2026-12-21 19:32+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: ../../felupe/docs/index.rst:237
+#: ../../felupe/docs/index.rst:239
 msgid "Contents:"
 msgstr "内容:"
 
@@ -235,13 +235,13 @@ msgstr "FElupeの機能は、コミュニティによって作成された拡張
 msgid "Package"
 msgstr "パッケージ"
 
-#: ../../felupe/docs/index.rst:109
-msgid "Description"
-msgstr "説明"
-
 #: ../../felupe/docs/index.rst:111
 msgid "`contique <https://github.com/adtzlr/contique>`_"
 msgstr ""
+
+#: ../../felupe/docs/index.rst:109
+msgid "Description"
+msgstr "説明"
 
 #: ../../felupe/docs/index.rst:111
 msgid "Numerical continuation of nonlinear equilibrium equations."
@@ -287,57 +287,68 @@ msgstr "`feplot <https://github.com/ZAARAOUI999/feplot>`_"
 msgid "A visualization tool for FElupe"
 msgstr "FElupeのための視覚化ツール"
 
-#: ../../felupe/docs/index.rst:126
+#: ../../felupe/docs/index.rst:124
+msgid ""
+"`thrmFEM <https://gitlab.fhnw.ch/institute-for-sustainability-and-energy-in-"
+"construction-ineb/thrmfem>`_"
+msgstr ""
+
+#: ../../felupe/docs/index.rst:124
+msgid ""
+"Finite element analysis in the thermal domain of the built environment."
+msgstr ""
+
+#: ../../felupe/docs/index.rst:128
 msgid "Performance"
 msgstr "パフォーマンス"
 
-#: ../../felupe/docs/index.rst:127
+#: ../../felupe/docs/index.rst:129
 msgid ""
 "This is a simple benchmark to compare assembly times for linear elasticity "
 "and hyperelasticity on tetrahedrons."
 msgstr "これは、四面体上の線形弾性と超弾性のアセンブリ時間を比較する簡単なベンチマークです。"
 
-#: ../../felupe/docs/index.rst:135
+#: ../../felupe/docs/index.rst:137
 msgid "Analysis"
 msgstr "解析"
 
-#: ../../felupe/docs/index.rst:135
+#: ../../felupe/docs/index.rst:137
 msgid "DOF/s"
 msgstr "DOF/s"
 
-#: ../../felupe/docs/index.rst:137
+#: ../../felupe/docs/index.rst:139
 msgid "Linear-Elastic"
 msgstr "線形弾性"
 
-#: ../../felupe/docs/index.rst:137
+#: ../../felupe/docs/index.rst:139
 msgid "343872 +/-58833"
 msgstr ""
 
-#: ../../felupe/docs/index.rst:139
+#: ../../felupe/docs/index.rst:141
 msgid "Hyperelastic"
 msgstr "超弾性"
 
-#: ../../felupe/docs/index.rst:139
+#: ../../felupe/docs/index.rst:141
 msgid "213350 +/-41843"
 msgstr ""
 
-#: ../../felupe/docs/index.rst:142
+#: ../../felupe/docs/index.rst:144
 msgid ""
 "Tested on: Windows 11, Python 3.13, Intel® Core™ i7-11850H @ 2.50GHz, 32GB "
 "RAM."
 msgstr ""
 
-#: ../../felupe/docs/index.rst:247
+#: ../../felupe/docs/index.rst:249
 msgid "License"
 msgstr "ライセンス"
 
-#: ../../felupe/docs/index.rst:249
+#: ../../felupe/docs/index.rst:251
 msgid ""
 "FElupe - Finite Element Analysis (C) 2021-2026 Andreas Dutzler, Graz "
 "(Austria)."
 msgstr ""
 
-#: ../../felupe/docs/index.rst:251
+#: ../../felupe/docs/index.rst:253
 msgid ""
 "This program is free software: you can redistribute it and/or modify it "
 "under the terms of the GNU General Public License as published by the Free "
@@ -346,7 +357,7 @@ msgid ""
 msgstr ""
 "このプログラムはフリー・ソフトウェアです。あなたは、フリー・ソフトウェア財団によって発行されたGNU一般公衆利用許諾契約書のバージョン3、または（あなたの選択により）それ以降のバージョンのいずれかに従って、このプログラムを再配布、または改変することができます。"
 
-#: ../../felupe/docs/index.rst:253
+#: ../../felupe/docs/index.rst:255
 msgid ""
 "This program is distributed in the hope that it will be useful, but WITHOUT "
 "ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
@@ -355,7 +366,7 @@ msgid ""
 msgstr ""
 "このプログラムは有用であることを願って配布されていますが、いかなる保証もありません。商品性や特定目的への適合性の暗黙の保証さえもありません。詳細はGNU一般公衆利用許諾契約書をご覧ください。"
 
-#: ../../felupe/docs/index.rst:255
+#: ../../felupe/docs/index.rst:257
 msgid ""
 "You should have received a copy of the GNU General Public License along with"
 " this program. If not, see `<https://www.gnu.org/licenses/>`_."
@@ -363,18 +374,18 @@ msgstr ""
 "あなたはこのプログラムとともにGNU一般公衆利用許諾契約書のコピーを受け取っているはずです。そうでない場合は、 "
 "`<https://www.gnu.org/licenses/>`_ を参照してください。"
 
-#: ../../felupe/docs/index.rst:258
+#: ../../felupe/docs/index.rst:260
 msgid "Indices and tables"
 msgstr "インデックスとテーブル"
 
-#: ../../felupe/docs/index.rst:260
+#: ../../felupe/docs/index.rst:262
 msgid ":ref:`genindex`"
 msgstr ":ref:`genindex`"
 
-#: ../../felupe/docs/index.rst:261
+#: ../../felupe/docs/index.rst:263
 msgid ":ref:`modindex`"
 msgstr ":ref:`modindex`"
 
-#: ../../felupe/docs/index.rst:262
+#: ../../felupe/docs/index.rst:264
 msgid ":ref:`search`"
 msgstr ":ref:`search`"
