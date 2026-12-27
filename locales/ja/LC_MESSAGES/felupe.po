@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 19:32+0000\n"
+"POT-Creation-Date: 2026-12-27 03:41+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -947,14 +947,14 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_protocol.pydocstring
 #: of felupe.mechanics._protocol.Item:46
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:36
+#: of felupe.mechanics._solidbody.SolidBody:57
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_cauchy_stress.pydocstring
 #: of felupe.mechanics._solidbody_cauchy_stress.SolidBodyCauchyStress:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_force.pydocstring
 #: of felupe.mechanics._solidbody_force.SolidBodyForce:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:45
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:68
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
 #: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible.restore:15
@@ -1585,7 +1585,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_protocol.pydocstring
 #: of felupe.mechanics._protocol.Item:64
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:81
+#: of felupe.mechanics._solidbody.SolidBody:102
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
 #: of felupe.mechanics._solidbody.SolidBody.checkpoint:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
@@ -1596,7 +1596,7 @@ msgstr ""
 #: of felupe.mechanics._solidbody_force.SolidBodyForce:31
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:282
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:305
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
 #: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible.checkpoint:7
@@ -2865,6 +2865,11 @@ msgstr ""
 #: of felupe.mechanics._multipoint._constraint.MultiPointConstraint:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_protocol.pydocstring
 #: of felupe.mechanics._protocol.Item:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_cutback.pydocstring
 #: of felupe.plugins._cutback.CutbackPlugin:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_dashboard/_plugin.pydocstring
@@ -3140,7 +3145,7 @@ msgstr ""
 #: of felupe.mechanics._multipoint._constraint.MultiPointConstraint:267
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:307
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:330
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
 #: of felupe.mesh._tools.extrude:99
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mesh/__init__.pydocstring
@@ -11322,7 +11327,7 @@ msgstr ""
 #: of felupe.constitution._mixed.NearlyIncompressible:9
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:57
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:80
 msgid ""
 "\\Pi_{int}(\\boldsymbol{F}, p, \\bar{J}) =\n"
 "    \\int_V \\hat{\\psi}(\\boldsymbol{F})\\ dV +\n"
@@ -12842,7 +12847,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
 #: of felupe.mechanics._helpers.StateNearlyIncompressible:14
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:128
+#: of felupe.mechanics._solidbody.SolidBody:149
 msgid ":py:obj:`felupe.SolidBodyNearlyIncompressible`"
 msgstr ""
 
@@ -12853,7 +12858,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
 #: of felupe.mechanics._helpers.StateNearlyIncompressible:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:129
+#: of felupe.mechanics._solidbody.SolidBody:150
 msgid ""
 "A (nearly) incompressible solid body with methods for the assembly of sparse"
 " vectors/matrices."
@@ -15704,7 +15709,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
-#: of felupe.field._axi.FieldAxisymmetric:48
+#: of felupe.field._axi.FieldAxisymmetric:53
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_container.pydocstring
 #: of felupe.field._container.FieldContainer:75
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_dual.pydocstring
@@ -15717,7 +15722,7 @@ msgid ":py:obj:`felupe.Field`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
-#: of felupe.field._axi.FieldAxisymmetric:49
+#: of felupe.field._axi.FieldAxisymmetric:54
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_container.pydocstring
 #: of felupe.field._container.FieldContainer:76
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_dual.pydocstring
@@ -17029,7 +17034,16 @@ msgid "component 2 = radial component"
 msgstr "component 2 = radial component"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
-#: of felupe.field._axi.FieldAxisymmetric:30
+#: of felupe.field._axi.FieldAxisymmetric:20
+msgid ""
+"The radial coordinates of the points of the cells must be non-negative, "
+":math:`R \\ge 0`, otherwise a :class:`ValueError` is raised. Round-off of a "
+"mesh transformation, e.g. :math:`R = -10^{-17}`, is moved onto the axis by "
+"``mesh.y[mesh.y < 0] = 0``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
+#: of felupe.field._axi.FieldAxisymmetric:35
 msgid ""
 "This is a modified :class:`Field` in which the radial coordinates are "
 "evaluated at the numeric integration points ``q`` for each cell ``c``. The "
@@ -17039,7 +17053,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
-#: of felupe.field._axi.FieldAxisymmetric:35
+#: of felupe.field._axi.FieldAxisymmetric:40
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_axi.pydocstring
 #: of felupe.field._axi.FieldAxisymmetric.grad:6
 msgid ""
@@ -19719,7 +19733,7 @@ msgstr ""
 #: ../../felupe/docs/felupe/mechanics.rst:28:<autosummary>:1
 #: ../../felupe/docs/felupe/thermal.rst:27:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:132
+#: of felupe.mechanics._solidbody.SolidBody:153
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_time_step.pydocstring
 #: of felupe.mechanics._time_step.TimeStep:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_xdmf_writer.pydocstring
@@ -20179,9 +20193,7 @@ msgid ""
 msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:76:<autosummary>:1
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
-#: of felupe.mechanics._helpers.Evaluate:1
-msgid "A class with evaluate methods of an Item."
+msgid "A class with the evaluate methods of an item, e.g. of a solid body."
 msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:76:<autosummary>:1
@@ -20296,22 +20308,85 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
 #: of felupe.mechanics._solidbody.SolidBody:37
 msgid ""
+"Methods to evaluate the constitutive material of the solid body, which store"
+" their results in ``results``. A given field container replaces the field "
+"container of the solid body."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:41
+msgid ""
+"``evaluate.gradient(field=None, args=(), kwargs=None)``: the gradients of "
+"the strain energy density function, i.e. the first Piola-Kirchhoff stress "
+"tensor :math:`\\boldsymbol{P}` and, for mixed fields, the gradients w.r.t. "
+"the other fields. The arguments are passed to the gradient of the material."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:45
+msgid ""
+"``evaluate.hessian(field=None, args=(), kwargs=None)``: the hessians of the "
+"strain energy density function, i.e. the fourth-order elasticity tensor and,"
+" for mixed fields, the other second partial derivatives."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:48
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:59
+msgid ""
+"``evaluate.stress(field=None)``: the first Piola-Kirchhoff stress tensor."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:49
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:60
+msgid ""
+"``evaluate.kirchhoff_stress(field=None)``: the Kirchhoff stress tensor "
+":math:`\\boldsymbol{\\tau} = \\boldsymbol{P}\\ \\boldsymbol{F}^T`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:51
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:62
+msgid ""
+"``evaluate.cauchy_stress(field=None)``: the Cauchy stress tensor "
+":math:`\\boldsymbol{\\sigma} = J^{-1}\\ \\boldsymbol{P}\\ "
+"\\boldsymbol{F}^T`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:54
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:65
+msgid "mechanics.Evaluate"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
+#: of felupe.mechanics._solidbody.SolidBody:58
+msgid ""
 "The total potential energy of internal forces is given in Eq. "
 ":eq:`solidbody`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:39
+#: of felupe.mechanics._solidbody.SolidBody:60
 msgid "\\Pi_{int}(\\boldsymbol{F}) = \\int_V \\psi(\\boldsymbol{F})\\ dV"
 msgstr "\\Pi_{int}(\\boldsymbol{F}) = \\int_V \\psi(\\boldsymbol{F})\\ dV"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:44
+#: of felupe.mechanics._solidbody.SolidBody:65
 msgid "with its variation, see Eq. :eq:`solidbody-variation`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:46
+#: of felupe.mechanics._solidbody.SolidBody:67
 msgid ""
 "\\delta_\\boldsymbol{u}(\\Pi_{int}) =\n"
 "    \\int_V \\frac{\\partial \\psi}{\\partial \\boldsymbol{F}} \\ dV\n"
@@ -20322,7 +20397,7 @@ msgstr ""
 "\\longrightarrow \\boldsymbol{f}_\\boldsymbol{u}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:53
+#: of felupe.mechanics._solidbody.SolidBody:74
 msgid ""
 "and linearization, see Eq. :eq:`solidbody-linearization`. The right-arrows "
 "in Eq. :eq:`solidbody-variation` and Eq. :eq:`solidbody-linearization` "
@@ -20330,7 +20405,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:57
+#: of felupe.mechanics._solidbody.SolidBody:78
 msgid ""
 "\\delta_\\boldsymbol{u}\\Delta_\\boldsymbol{u}(\\Pi_{int}) =\n"
 "    \\int_V \\delta\\boldsymbol{F} :\n"
@@ -20347,14 +20422,14 @@ msgstr ""
 "\\longrightarrow \\boldsymbol{K}_{\\boldsymbol{u}\\boldsymbol{u}}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:67
+#: of felupe.mechanics._solidbody.SolidBody:88
 msgid ""
 "The displacement-based formulation leads to a linearized equation system as "
 "given in Eq. :eq:`solidbody-final`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:70
+#: of felupe.mechanics._solidbody.SolidBody:91
 msgid ""
 "\\boldsymbol{K}_{\\boldsymbol{u}\\boldsymbol{u}} \\cdot \\delta \\boldsymbol{u} +\n"
 "    \\boldsymbol{f}_\\boldsymbol{u} = \\boldsymbol{0}"
@@ -20363,7 +20438,7 @@ msgstr ""
 "    \\boldsymbol{f}_\\boldsymbol{u} = \\boldsymbol{0}"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:77
+#: of felupe.mechanics._solidbody.SolidBody:98
 msgid ""
 "This class also supports ``umat`` with mixed-field formulations like "
 ":class:`~felupe.NearlyIncompressible` or "
@@ -20371,7 +20446,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:105
+#: of felupe.mechanics._solidbody.SolidBody:126
 msgid ""
 "A time-dependent material, e.g. a viscoelastic material, takes the time "
 "increment of the solid body as input, like the deformation gradient. The "
@@ -20383,7 +20458,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody.pydocstring
-#: of felupe.mechanics._solidbody.SolidBody:131
+#: of felupe.mechanics._solidbody.SolidBody:152
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_xdmf_writer.pydocstring
 #: of felupe.plugins._xdmf_writer.XDMFWriterPlugin:47
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/thermal/_solidbody_heat_flux.pydocstring
@@ -20523,7 +20598,37 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:48
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:46
+msgid ""
+"Methods to evaluate the constitutive material of the solid body, which store"
+" their results in ``results``. A given field container replaces the field "
+"container of the solid body and updates the internal fields of the pressure "
+"and of the volume ratio by one Newton-Raphson iteration."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:51
+msgid ""
+"``evaluate.gradient(field=None, parallel=False, args=(), kwargs=None)``: a "
+"list with the first Piola-Kirchhoff stress tensor :math:`\\boldsymbol{P} = "
+"\\partial \\hat{\\psi} / \\partial \\boldsymbol{F} + p\\ \\partial J / "
+"\\partial \\boldsymbol{F}`. The arguments are passed to the gradient of the "
+"material."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:56
+msgid ""
+"``evaluate.hessian(field=None, parallel=False, args=(), kwargs=None)``: a "
+"list with the fourth-order elasticity tensor, including the contribution of "
+"the internal field of the pressure."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
+#: of
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:71
 msgid ""
 "This nearly-incompressible solid body works best with "
 ":class:`~felupe.RegionQuad` and :class:`~felupe.RegionHexahedron` regions. "
@@ -20533,7 +20638,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:53
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:76
 msgid ""
 "The total potential energy of internal forces for a three-field variational "
 "approach, suitable for nearly-incompressible material behaviour, is given in"
@@ -20542,7 +20647,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:65
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:88
 msgid ""
 "with the volumetric part of the strain energy density function "
 ":math:`U(\\bar{J})`, see :class:`~felupe.VolumetricStrainEnergy`. Its first "
@@ -20554,7 +20659,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:71
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:94
 msgid ""
 "\\delta_\\boldsymbol{u}(\\Pi_{int}) &=\n"
 "    \\int_V \\left( \\frac{\\partial \\hat{\\psi}}{\\partial \\boldsymbol{F}} +\n"
@@ -20573,7 +20678,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:88
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:111
 msgid ""
 "and linearizations, see Eq. :eq:`nearlyinc-linearizations` [1]_ [2]_ [3]_. "
 "The right-arrows in Eq. :eq:`nearlyinc-variations` and Eq. :eq:`nearlyinc-"
@@ -20583,7 +20688,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:93
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:116
 msgid ""
 "\\delta_\\boldsymbol{u}\\Delta_\\boldsymbol{u}(\\Pi_{int}) &=\n"
 "    \\int_V \\delta\\boldsymbol{F} : \\left(\n"
@@ -20609,7 +20714,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:117
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:140
 msgid ""
 "The assembled constraint equations for the variations w.r.t. the dual fields"
 " :math:`p` and :math:`\\bar{J}` are given in Eq. :eq:`nearlyinc-"
@@ -20618,7 +20723,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:120
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:143
 msgid ""
 "r_p &= \\left( \\frac{v}{V} - \\bar{J} \\right) V\n"
 "\n"
@@ -20627,7 +20732,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:128
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:151
 msgid ""
 "The volumetric part of the strain energy density function is given by "
 "``volumetric``, see :class:`~felupe.VolumetricStrainEnergy` for the kinds "
@@ -20639,13 +20744,13 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:136
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:159
 msgid "**Hu-Washizu Three-Field-Variational Principle**"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:138
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:161
 msgid ""
 "The Three-Field-Variation :math:`(\\boldsymbol{u},p,\\bar{J})` leads to a "
 "linearized equation system with nine sub block-matrices, see Eq. :eq:`hu-"
@@ -20659,7 +20764,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:146
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:169
 msgid ""
 "\\begin{bmatrix}\n"
 "    \\boldsymbol{K}_{\\boldsymbol{u}\\boldsymbol{u}}\n"
@@ -20684,7 +20789,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:169
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:192
 msgid ""
 "A condensed representation of the equation system, only dependent on the "
 "primary unknowns :math:`\\boldsymbol{u}` is carried out. To do so, the "
@@ -20694,7 +20799,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:174
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:197
 msgid ""
 "\\begin{bmatrix}\n"
 "    \\boldsymbol{K}_{\\boldsymbol{u}\\boldsymbol{u}}\n"
@@ -20719,7 +20824,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:197
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:220
 msgid ""
 "Lines two and three are contracted by summation as given in Eq. "
 ":eq:`nearlyinc-contracted-sum`. This eliminates :math:`\\bar{J}` from the "
@@ -20728,7 +20833,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:200
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:223
 msgid ""
 "\\begin{bmatrix}\n"
 "    \\boldsymbol{K}_{\\boldsymbol{u}\\boldsymbol{u}}\n"
@@ -20749,7 +20854,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:219
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:242
 msgid ""
 "Next, the second line is left-expanded by "
 ":math:`\\frac{1}{V}~\\boldsymbol{K}_{\\boldsymbol{u}p}` and both equations "
@@ -20758,7 +20863,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:223
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:246
 msgid ""
 "\\left(\n"
 "    \\boldsymbol{K}_{\\boldsymbol{u}\\boldsymbol{u}}\n"
@@ -20771,7 +20876,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:234
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:257
 msgid ""
 "The secondary unknowns are evaluated after solving the primary unknowns, see"
 " Eq. :eq:`nearlyinc-final`."
@@ -20779,7 +20884,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:237
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:260
 msgid ""
 "\\delta \\bar{J} &= \\frac{1}{V} \\delta \\boldsymbol{u} \\cdot\n"
 "    \\boldsymbol{K}_{\\boldsymbol{u}p} + \\frac{v}{V} - \\bar{J}\n"
@@ -20789,7 +20894,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:245
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:268
 msgid ""
 "The condensed constraint equation in Eq. :eq:`nearlyinc-contracted-sum-"
 "final` is given in Eq. :eq:`nearlyinc-constraint`"
@@ -20797,7 +20902,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:248
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:271
 msgid ""
 "\\frac{\\bar{U}''~r_p + r_{\\bar{J}}}{V} =\n"
 "    \\bar{U}' + \\bar{U}'' \\left( \\frac{v}{V} - \\bar{J} \\right) - p"
@@ -20805,20 +20910,20 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:254
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:277
 msgid ""
 "and the deformed volume is evaluated by Eq. :eq:`nearlyinc-deformed-volume`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:256
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:279
 msgid "v = \\int_V J\\ dV"
 msgstr "v = \\int_V J\\ dV"
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:261
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:284
 msgid ""
 "The terms :math:`\\bar{U}' + \\bar{U}''\\ (\\dots)` in Eq. :eq:`nearlyinc-"
 "final` and Eq. :eq:`nearlyinc-constraint` are the linearizations of "
@@ -20831,7 +20936,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:269
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:292
 msgid ""
 "For a converged solution, the internal fields are given by :math:`\\bar{J} ="
 " v/V` and :math:`p = U'(\\bar{J})`. Hence, the assembled vector is the "
@@ -20842,7 +20947,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:274
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:297
 msgid ""
 "\\Pi_{int}(\\boldsymbol{u}) = \\int_V \\hat{\\psi}(\\boldsymbol{F})\\ dV +\n"
 "    \\sum V\\ U\\left( \\frac{v}{V} \\right)"
@@ -20850,7 +20955,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:308
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:331
 msgid ""
 "J. Bonet, A. J. Gil, and R. D. Wood, \"Nonlinear Solid Mechanics for Finite "
 "Element Analysis: Statics\". Cambridge University Press, Jun. 05, 2016. doi:"
@@ -20859,7 +20964,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:312
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:335
 msgid ""
 "O. C. Zienkiewicz, R. L. Taylor and J.Z. Zhu, \"The Finite Element Method: "
 "its Basis and Fundamentals\". Elsevier, 2013. doi: 10.1016/c2009-0-24909-9."
@@ -20867,7 +20972,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:315
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:338
 msgid ""
 "G. A. Holzapfel, \"Nonlinear Solid Mechanics. A Continuum Approach for "
 "Engineering\". Wiley, 2000. isbn: 047182304X."
@@ -20875,7 +20980,7 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:318
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:341
 msgid ""
 "J. A. Schönherr, P. Schneider, and C. Mittelstedt, \"Robust hybrid/mixed "
 "finite elements for rubber-like materials under severe compression\", "
@@ -20885,13 +20990,13 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:325
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:348
 msgid ":py:obj:`felupe.StateNearlyIncompressible`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_solidbody_incompressible.pydocstring
 #: of
-#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:326
+#: felupe.mechanics._solidbody_incompressible.SolidBodyNearlyIncompressible:349
 msgid ""
 "A State with internal cell-wise constant fields for (nearly) incompressible "
 "solid bodies."
@@ -26295,6 +26400,48 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
 #: of felupe.mechanics._contact._base.ContactRigidBase:120
 msgid "A node-to-surface contact with a rigid cylinder."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
+#: of felupe.mechanics._helpers.Evaluate:1
+msgid ""
+"A class with the evaluate methods of an item, e.g. of a solid body. The "
+"methods are provided by the item, see e.g. the attribute ``evaluate`` of "
+":class:`~felupe.SolidBody` or of "
+":class:`~felupe.SolidBodyNearlyIncompressible`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
+#: of felupe.mechanics._helpers.Evaluate:5
+msgid ""
+"A method which evaluates the gradients of the item, e.g. the first Piola-"
+"Kirchhoff stress tensor of a solid body."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
+#: of felupe.mechanics._helpers.Evaluate:8
+msgid ""
+"A method which evaluates the hessians of the item, e.g. the fourth-order "
+"elasticity tensor of a solid body."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
+#: of felupe.mechanics._helpers.Evaluate:11
+msgid ""
+"A method which returns the stress tensor. If None, the first gradient is "
+"returned (default is None)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
+#: of felupe.mechanics._helpers.Evaluate:14
+msgid "A method which returns the Cauchy stress tensor (default is None)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_helpers.pydocstring
+#: of felupe.mechanics._helpers.Evaluate:16
+msgid ""
+"A method which returns the Kirchhoff stress tensor (default is None). It is "
+"only added together with ``cauchy_stress``."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_update.pydocstring
