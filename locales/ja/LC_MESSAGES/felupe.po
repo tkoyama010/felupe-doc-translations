@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 04:02+0000\n"
+"POT-Creation-Date: 2026-12-29 05:26+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -910,17 +910,17 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cartesian.pydocstring
 #: of felupe.mechanics._pointconstraint.PointConstraint.update:10
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:36
+#: of felupe.mechanics._contact._base.ContactRigidBase:50
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:11
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:11
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:61
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:66
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:11
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:49
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:55
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cylindrical.pydocstring
 #: of felupe.mechanics._cylindrical.CylindricalConstraint:44
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cylindrical.pydocstring
@@ -1561,11 +1561,11 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cartesian.pydocstring
 #: of felupe.mechanics._cartesian.CartesianConstraint:76
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:59
+#: of felupe.mechanics._contact._base.ContactRigidBase:135
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:126
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:146
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:234
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:240
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_curve.pydocstring
 #: of felupe.mechanics._curve.CharacteristicCurve:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cylindrical.pydocstring
@@ -2857,6 +2857,8 @@ msgstr ""
 #: of felupe.field._container.FieldContainer:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cartesian.pydocstring
 #: of felupe.mechanics._cartesian.CartesianConstraint:0
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_cylindrical.pydocstring
 #: of felupe.mechanics._cylindrical.CylindricalConstraint:0
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
@@ -19835,11 +19837,11 @@ msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:47:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:19
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:19
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:19
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_job.pydocstring
 #: of felupe.mechanics._job.Job:138
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_multipoint/_constraint.pydocstring
@@ -20105,7 +20107,7 @@ msgstr ""
 
 #: ../../felupe/docs/felupe/mechanics.rst:64:<autosummary>:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:211
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:305
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
 #: of felupe.mechanics._contact._plane.ContactRigidPlane:1
 msgid ""
@@ -21614,11 +21616,11 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:18
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:18
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:18
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_multipoint/_constraint.pydocstring
 #: of
 #: felupe.mechanics._multipoint._constraint.MultiPointConstraint.checkpoint:18
@@ -25469,14 +25471,24 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:50
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:47
+msgid ""
+"The index of an additional point, whose degrees of freedom are the rotations"
+" (in rad) of the plane about the center-point, see the notes of "
+":class:`~felupe.mechanics.ContactRigidBase`. Its coordinates are not used, "
+"i.e. it may be located at the center-point. If None, the rotations are "
+"locked. Default is None."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:56
 msgid ""
 "A :class:`~felupe.ContactRigidPlane` is supported as an item in a "
 ":class:`~felupe.Step`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:55
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:61
 msgid ""
 "The contact formulation is based on a penalty method. The multiplier should "
 "be chosen sufficiently large to enforce the contact constraints, but not too"
@@ -25486,7 +25498,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:61
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:67
 msgid ""
 "The contact activation is based on the gap between the center-point and the "
 "points in potential contact. The gap is evaluated in the deformed "
@@ -25495,7 +25507,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:66
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:72
 msgid ""
 "\\Delta \\boldsymbol{x} &= \\boldsymbol{x} - \\boldsymbol{x}_c\n"
 "\n"
@@ -25505,14 +25517,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:75
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:81
 msgid ""
 "The contact normal force and tangent stiffness matrix are evaluated as a "
 "penalty contribution proportional to the gap, see Eq. :eq:`contact-force`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:78
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:84
 msgid ""
 "\\boldsymbol{f}_n &= \\lambda_n\\ g\\ \\boldsymbol{n}, \\quad\n"
 "    f_n = |\\boldsymbol{f}_n| = -\\lambda_n\\ g\n"
@@ -25523,7 +25535,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:88
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:94
 msgid ""
 "The tangential contact friction forces are evaluated according to a Coulomb "
 "friction law with an elastic (penalty) stick and a return mapping, similar "
@@ -25537,7 +25549,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:98
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:104
 msgid ""
 "\\boldsymbol{P}_t &= \\boldsymbol{1} - \\boldsymbol{P}_n\n"
 "\n"
@@ -25548,7 +25560,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:108
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:114
 msgid ""
 "For points which come into contact within the increment, the reference gap "
 "vector is located at the (linearly interpolated) point of first contact, "
@@ -25558,7 +25570,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:113
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:119
 msgid ""
 "s &= \\frac{-g}{g_n - g}, \\quad \\boldsymbol{e} = s\\ \\boldsymbol{P}_t\n"
 "    \\left( \\Delta \\boldsymbol{x} - \\Delta \\boldsymbol{x}_n \\right)\n"
@@ -25569,14 +25581,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:123
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:129
 msgid ""
 "The trial friction force is checked against the Coulomb limit, see Eq. "
 ":eq:`contact-friction-state`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:126
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:132
 msgid ""
 "\\boldsymbol{f}_t^{trial} &= \\lambda_t\\ \\boldsymbol{e}\n"
 "\n"
@@ -25589,7 +25601,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:138
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:144
 msgid ""
 "With an allowable elastic slip :math:`\\gamma` (``elastic_slip``), the "
 "tangential multiplier is not constant but proportional to the normal force, "
@@ -25599,7 +25611,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:144
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:150
 msgid ""
 "\\lambda_t = \\frac{\\mu\\ f_n}{\\gamma}, \\quad\n"
 "    \\frac{\\partial \\lambda_t}{\\partial \\Delta \\boldsymbol{x}}\n"
@@ -25607,7 +25619,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:151
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:157
 msgid ""
 "In case of sticking contact, the tangential forces are equal to the trial "
 "forces, see Eq. :eq:`contact-friction-stick`. With an allowable elastic "
@@ -25617,7 +25629,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:156
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:162
 msgid ""
 "\\boldsymbol{f}_t &= \\boldsymbol{f}_t^{trial}\n"
 "\n"
@@ -25625,7 +25637,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:163
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:169
 msgid ""
 "In case of sliding contact, the tangential forces are projected to the "
 "friction limit and the reference gap vectors are updated, see Eq. "
@@ -25633,7 +25645,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:167
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:173
 msgid ""
 "\\hat{\\boldsymbol{t}} &= \\frac{\\boldsymbol{e}}{|\\boldsymbol{e}|}\n"
 "\n"
@@ -25644,7 +25656,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:177
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:183
 msgid ""
 "The consistent tangential stiffness matrix for sliding contact is given in "
 "Eq. :eq:`contact-friction-slide-stiffness`. The second term couples the "
@@ -25652,7 +25664,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:181
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:187
 msgid ""
 "\\boldsymbol{K}_t &= \\frac{\\mu\\ f_n}{|\\boldsymbol{e}|} \\left(\n"
 "    \\boldsymbol{1} - \\hat{\\boldsymbol{t}} \\otimes \\hat{\\boldsymbol{t}}\n"
@@ -25661,14 +25673,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:189
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:195
 msgid ""
 "With ``symmetric=True``, the symmetric part of the stiffness matrix is "
 "returned."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:191
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:197
 msgid ""
 "If ``items`` are given, the multipliers are scaled by the mean normal and "
 "the mean tangential stiffness of the diagonal blocks of the stiffness "
@@ -25678,7 +25690,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:197
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:203
 msgid ""
 "\\lambda_n &= \\lambda_n^{\\star}\\ \\frac{1}{n} \\sum_a \\boldsymbol{K}_{aa} :\n"
 "    \\boldsymbol{P}_n\n"
@@ -25688,7 +25700,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:206
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:212
 msgid ""
 "The stiffness matrices of the items are not assembled by the contact: the "
 "cached stiffness matrices ``item.results.stiffness`` of the last assembly "
@@ -25697,7 +25709,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:210
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:216
 msgid ""
 "``multiplier_update=\"once\"`` (default): the multipliers are evaluated on "
 "the first evaluation, usually with the initial stiffness matrices of the "
@@ -25711,7 +25723,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:218
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:224
 msgid ""
 "``multiplier_update=\"increment\"``: the multipliers are evaluated after "
 "each converged increment, when the trial state variables are accepted by "
@@ -25727,7 +25739,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:229
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:235
 msgid ""
 "``multiplier_update=\"iteration\"``: the multipliers are evaluated in each "
 "evaluation of the contact with the stiffness matrices of the items of the "
@@ -25735,14 +25747,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:235
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:241
 msgid ""
 "This example shows how to use a :class:`~felupe.ContactRigidPlane`. An "
 "additional center-point is added to a mesh."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:254
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:260
 msgid ""
 "A :class:`~felupe.ContactRigidPlane` defines the contact, which connects the"
 " displacement degrees of freedom of the center-point with the dofs of points"
@@ -25751,7 +25763,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:287
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:293
 msgid ""
 "The mesh is fixed on the left end face and a ramped "
 ":class:`~felupe.Boundary` is applied on the center-point of the "
@@ -25760,7 +25772,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._plane.ContactRigidPlane:307
+#: of felupe.mechanics._contact._plane.ContactRigidPlane:313
 msgid ""
 "A view on the deformed mesh including the :class:`~felupe.ContactRigidPlane`"
 " is plotted."
@@ -25784,17 +25796,18 @@ msgstr ""
 msgid ""
 "A dict with copies of the state variables of the last converged increment "
 "(the gap vectors, the reference gap vectors of the tangential (frictional) "
-"contact and the mask of active contact points) and the multipliers (with "
+"contact, the mask of active contact points and, with a rotation-point, the "
+"rotation-vector and the rotation matrix) and the multipliers (with "
 "``multiplier_update=\"increment\"``, the multipliers of the next increment, "
 "evaluated after the last converged increment)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:12
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:12
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_plane.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:12
+#: of felupe.mechanics._contact._base.ContactRigidBase.checkpoint:13
 msgid ""
 "The state variables are only updated after a converged increment. The field "
 "is not included in the checkpoint, see e.g. :meth:`SolidBody.checkpoint() "
@@ -25892,7 +25905,17 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:62
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:59
+msgid ""
+"The index of an additional point, whose degrees of freedom are the rotations"
+" (in rad) of the cylinder about the center-point, e.g. for a rolling "
+"cylinder, see the notes below. Its coordinates are not used, i.e. it may be "
+"located at the center-point. If None, the rotations are locked. Default is "
+"None."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:67
 msgid ""
 "A :class:`~felupe.ContactRigidCylinder` is supported as an item in a "
 ":class:`~felupe.Step`. The contact formulation is the same as for a "
@@ -25907,7 +25930,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:72
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:77
 msgid ""
 "\\boldsymbol{P}_a &= \\boldsymbol{1} - \\boldsymbol{a} \\otimes \\boldsymbol{a},\n"
 "    \\quad \\boldsymbol{r} = \\boldsymbol{P}_a\\ \\Delta \\boldsymbol{x},\n"
@@ -25921,7 +25944,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:85
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:90
 msgid ""
 "The consistent normal stiffness includes the curvature term, see Eq. "
 ":eq:`cylinder-normal-stiffness`. For points outside of the cylinder, this "
@@ -25930,7 +25953,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:89
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:94
 msgid ""
 "\\boldsymbol{f}_n &= \\lambda_n\\ g\\ \\boldsymbol{n}\n"
 "\n"
@@ -25939,7 +25962,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:97
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:102
 msgid ""
 "For large increments, the gaps of the trial state in the first Newton-"
 "iterations may be much larger than the converged gaps. Then, the negative "
@@ -25953,7 +25976,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:106
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:111
 msgid ""
 "The elastic slip is measured in the current tangent plane. Its derivative "
 "includes the derivative of the tangential projection, see Eq. :eq:`cylinder-"
@@ -25964,7 +25987,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:112
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:117
 msgid ""
 "\\boldsymbol{w} &= \\Delta \\boldsymbol{x} - \\Delta \\boldsymbol{x}^{ref}_n,\n"
 "    \\quad \\boldsymbol{e} = \\boldsymbol{P}_t\\ \\boldsymbol{w}\n"
@@ -25975,14 +25998,45 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:122
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:127
 msgid ""
-"The cylinder does not rotate, i.e. only the translational degrees of freedom"
-" of the center-point are coupled."
+"Without a rotation-point, the cylinder does not rotate, i.e. only the "
+"translational degrees of freedom of the center-point are coupled. With a "
+"rotation-point, the values of the displacement field at this point are the "
+"rotations of the cylinder about the center-point. The reference gap vectors "
+"are attached to the rotating surface, i.e. a cylinder with friction is able "
+"to roll. The theory is given in the notes of "
+":class:`~felupe.mechanics.ContactRigidBase`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:127
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:134
+msgid ""
+"The rotation about the axis of the cylinder is free for a towed cylinder, "
+"prescribed by a :class:`~felupe.Boundary` or driven by a "
+":class:`~felupe.PointLoad` (a torque) at the rotation-point. The moment of "
+"the contact forces is available as ``results.moment``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:138
+msgid ""
+"A free rotation is singular as long as there is no frictional contact. "
+"Hence, lock the rotation while the cylinder is pressed on the body and "
+"release it in a following :class:`~felupe.Step`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:141
+msgid ""
+"For 3d-meshes, the axis of the cylinder is also tilted by the other "
+"rotations. Usually, these have to be locked by a :class:`~felupe.Boundary`. "
+"For 2d-meshes, the first value of the rotation-point is the angle about the "
+":math:`z`-axis."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:147
 msgid ""
 "This example shows how to use a :class:`~felupe.ContactRigidCylinder`. A "
 "rubber block is indented by a rigid cylinder, which is dragged along the top"
@@ -25991,7 +26045,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:148
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:168
 msgid ""
 "The :class:`~felupe.ContactRigidCylinder` connects the center-point with the"
 " points of the top face, if they are in contact. The axis of the cylinder is"
@@ -26000,7 +26054,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:169
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:189
 msgid ""
 "The mesh is fixed on the bottom face. The center-point is moved downwards "
 "first and horizontally afterwards. For large increments, the contact status "
@@ -26010,17 +26064,57 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:193
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:213
 msgid ""
 "A view on the deformed mesh including the "
 ":class:`~felupe.ContactRigidCylinder` is plotted."
 msgstr ""
 
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:116
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:210
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:228
+msgid ""
+"With a rotation-point, the cylinder rolls on the block. In this example, the"
+" plane strain model of a strip is used. A center-point and a rotation-point "
+"are added on the axis of the cylinder."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:253
+msgid ""
+"The cylinder is pressed on the strip with a locked rotation in the first "
+"step. The rotation is released in the second step, where the center-point is"
+" moved horizontally. Both points are located at the same coordinates, hence "
+"they are selected by masks. The increments of the rolling distance should be"
+" smaller than the size of an element. Otherwise, all points may slide in a "
+"Newton-iteration, where the free rotation is singular. A "
+":class:`~felupe.CutbackPlugin` reduces the increment in this case."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:285
+msgid ""
+"The angle of the rolling cylinder is approximately the distance divided by "
+"the radius. The line from the center-point to the circumference shows the "
+"rotation."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:192
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:304
 msgid ":py:obj:`felupe.ContactRigidPlane`"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:307
+msgid ":py:obj:`felupe.mechanics.ContactRigidBase`"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder:308
+msgid ""
+"The base class of the rigid contacts, including the theory of a rotating "
+"rigid surface."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
@@ -26081,23 +26175,25 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
 #: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:23
-msgid "A flag to show the axis of the cylinder (3d only). Default is True."
+msgid ""
+"A flag to show the axis of the cylinder (3d only) and, with a rotation-"
+"point, a line on the cylinder which rotates with it. Default is True."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:25
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:27
 msgid ""
 "Clip the cylinder at the symmetry planes of the given axes. Default is "
 "(False, False, False)."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:28
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:30
 msgid "Additional keyword arguments for the meshes of the plotter."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_cylinder.pydocstring
-#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:31
+#: of felupe.mechanics._contact._cylinder.ContactRigidCylinder.plot:33
 msgid "The plotter with the cylinder."
 msgstr ""
 
@@ -26330,7 +26426,30 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:37
+#: of felupe.mechanics._contact._base.ContactRigidBase:34
+msgid ""
+"The index of an additional point, whose degrees of freedom are the rotations"
+" (in rad) of the rigid surface about the center-point, see the notes below. "
+"Its coordinates are not used, i.e. it may be located at the center-point. If"
+" None, the rotations are locked. Default is None."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:42
+msgid ""
+"The results of the last evaluation. With a rotation-point, these include the"
+" rotation matrix ``results.rotation`` with shape (3, 3) and the moment "
+"``results.moment`` with shape (3,) of the contact forces, which act on the "
+"points, w.r.t. the center-point."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:47
+msgid "ContactResults"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:51
 msgid ""
 "The geometry of the rigid surface is defined by the method "
 "``_kinematics(dx)`` of a subclass. For given gap vectors :math:`\\Delta "
@@ -26339,13 +26458,99 @@ msgid ""
 "\\partial g / \\partial \\Delta \\boldsymbol{x}` and the derivatives of the "
 "normal vectors w.r.t. the gap vectors (the curvatures) "
 ":math:`\\boldsymbol{H} = \\partial \\boldsymbol{n} / \\partial \\Delta "
-"\\boldsymbol{x}`, or None for a flat surface. The rigid surface does not "
-"rotate, i.e. only the translational degrees of freedom of the center-point "
-"are coupled."
+"\\boldsymbol{x}`, or None for a flat surface. Without a rotation-point, the "
+"rigid surface does not rotate, i.e. only the translational degrees of "
+"freedom of the center-point are coupled."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:46
+#: of felupe.mechanics._contact._base.ContactRigidBase:61
+msgid "**Rotation of the rigid surface**"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:63
+msgid ""
+"With a rotation-point, the rigid surface rotates about the center-point. The"
+" rotation-vector :math:`\\boldsymbol{\\psi}` are the values of the "
+"displacement field at the rotation-point and the rotation matrix "
+":math:`\\boldsymbol{R}` is parametrized incrementally, based on the last "
+"converged increment, as described in the notes of "
+":class:`~felupe.MultiPointConstraint`. For a rotation about a fixed axis, "
+"the values are the angles about this axis, also beyond :math:`2\\pi`. For "
+"2d-meshes, the first value is the angle of the rotation about the "
+":math:`z`-axis and the second value is locked by the normal multiplier."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:72
+msgid ""
+"The contact is evaluated in the reference frame of the rigid body, which "
+"rotates with the rigid surface, see Eq. :eq:`contact-rotation`. Hence, the "
+"method ``_kinematics(dx)`` of a subclass doesn't depend on the rotation and "
+"the reference (stick) gap vectors are attached to the rotating surface, e.g."
+" for a rolling cylinder. The state variables ``results.statevars`` are the "
+"gap vectors and the reference gap vectors in the reference frame of the "
+"rigid body, the contact flags, the rotation-vector and the rotation matrix."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:80
+msgid ""
+"\\Delta \\bar{\\boldsymbol{x}} &= \\boldsymbol{R}^T \\Delta \\boldsymbol{x}\n"
+"\n"
+"\\boldsymbol{f} &= \\boldsymbol{R}\\\n"
+"    \\bar{\\boldsymbol{f}}(\\Delta \\bar{\\boldsymbol{x}}), \\quad\n"
+"\\boldsymbol{K} = \\boldsymbol{R}\\ \\bar{\\boldsymbol{K}}\\ \\boldsymbol{R}^T"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:89
+msgid ""
+"The moment of the contact forces, which act on the points, and the residuals"
+" of the rotation-point are given in Eq. :eq:`contact-moment`, with the "
+"tangent operator :math:`\\boldsymbol{J}` of the exponential map, i.e. the "
+"residuals are work-conjugate to the rotation-vector."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:94
+msgid ""
+"\\boldsymbol{m} = -\\sum_a \\Delta \\boldsymbol{x}_a \\times \\boldsymbol{f}_a,\n"
+"\\qquad \\boldsymbol{r}_\\psi = \\boldsymbol{J}^T\\ \\boldsymbol{m}"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:100
+msgid ""
+"The derivatives of the contact forces w.r.t. a spin :math:`\\delta "
+"\\boldsymbol{\\theta} = \\boldsymbol{J}\\ \\delta \\boldsymbol{\\psi}` of "
+"the rigid surface are given by the stiffness blocks :math:`\\boldsymbol{K}`,"
+" see Eq. :eq:`contact-rotation-stiffness`. For this coupling, the consistent"
+" curvature term is always used, independent of the parameter ``curvature``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:106
+msgid ""
+"\\delta \\boldsymbol{f} = \\delta \\boldsymbol{\\theta} \\times \\boldsymbol{f}\n"
+"    - \\boldsymbol{K} \\left( \\delta \\boldsymbol{\\theta} \\times\n"
+"    \\Delta \\boldsymbol{x} \\right)"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:115
+msgid ""
+"A free rotation without a resistance leads to a singular stiffness matrix, "
+"e.g. the rotation of a cylinder about its axis without contact or without "
+"friction. Prescribe the rotations by a :class:`~felupe.Boundary` until the "
+"contact is established and release them in a following "
+":class:`~felupe.Step`. If the rotation-point is located at the center-point,"
+" both points must be selected by a mask."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
+#: of felupe.mechanics._contact._base.ContactRigidBase:122
 msgid ""
 "The base class provides the penalty-based normal contact, the Coulomb "
 "friction with the return mapping from the converged state, the stiffness-"
@@ -26358,7 +26563,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:53
+#: of felupe.mechanics._contact._base.ContactRigidBase:129
 msgid ""
 "A subclass, e.g. for a new shape of the rigid surface, only has to implement"
 " ``_kinematics(dx)``. The attributes, which are used by ``_kinematics(dx)``,"
@@ -26367,36 +26572,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:60
+#: of felupe.mechanics._contact._base.ContactRigidBase:136
 msgid ""
 "A custom contact with a rigid sphere (a rigid circle for 2d-meshes) is "
 "created by the gaps, the normal vectors and the curvatures of the sphere."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:80
+#: of felupe.mechanics._contact._base.ContactRigidBase:156
 msgid ""
 "A block is indented by the rigid sphere. An additional center-point is added"
 " to the mesh, which is moved downwards."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:109
+#: of felupe.mechanics._contact._base.ContactRigidBase:185
 msgid "Some points of the top face are in contact with the sphere."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:117
+#: of felupe.mechanics._contact._base.ContactRigidBase:193
 msgid "A node-to-surface contact with a rigid plane."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:119
+#: of felupe.mechanics._contact._base.ContactRigidBase:195
 msgid ":py:obj:`felupe.ContactRigidCylinder`"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/mechanics/_contact/_base.pydocstring
-#: of felupe.mechanics._contact._base.ContactRigidBase:120
+#: of felupe.mechanics._contact._base.ContactRigidBase:196
 msgid "A node-to-surface contact with a rigid cylinder."
 msgstr ""
 
