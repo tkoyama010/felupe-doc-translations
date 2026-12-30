@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 05:26+0000\n"
+"POT-Creation-Date: 2026-12-30 04:22+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -1031,13 +1031,13 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_xdmf_writer.pydocstring
 #: of felupe.plugins._xdmf_writer.XDMFWriterPlugin:30
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
-#: of felupe.quadrature._gauss_legendre.GaussLegendre:15
+#: of felupe.quadrature._gauss_legendre.GaussLegendre:14
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendreBoundary:14
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:15
+#: of felupe.quadrature._gauss_lobatto.GaussLobatto:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:14
+#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_scheme.pydocstring
 #: of felupe.quadrature._scheme.Scheme:6
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
@@ -1095,6 +1095,8 @@ msgstr ""
 #: of felupe.tools._post.curve:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
 #: of felupe.tools._post.moment:27
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:20
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.project:26
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
@@ -1757,17 +1759,17 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/plugins/_linesearch.pydocstring
 #: of felupe.plugins._linesearch.LinesearchPlugin:121
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
-#: of felupe.quadrature._gauss_legendre.GaussLegendre:25
+#: of felupe.quadrature._gauss_legendre.GaussLegendre:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendreBoundary:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:25
+#: of felupe.quadrature._gauss_lobatto.GaussLobatto:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:24
+#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
 #: of felupe.quadrature._sphere.BazantOh:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
-#: of felupe.quadrature._tetra.Tetrahedron:18
+#: of felupe.quadrature._tetra.Tetrahedron:22
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.TetrahedronBoundary:19
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
@@ -3157,7 +3159,7 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
 #: of felupe.quadrature._sphere.BazantOh:33
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
-#: of felupe.quadrature._tetra.Tetrahedron:56
+#: of felupe.quadrature._tetra.Tetrahedron:60
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:56
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/solve/_nested_dissection.pydocstring
@@ -16213,6 +16215,8 @@ msgstr ""
 #: of felupe.field._container.FieldContainer.plot:8
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_fields.pydocstring
 #: of felupe.field._container.FieldContainer.view:22
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:53
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/view/_field.pydocstring
 #: of felupe.view._field.ViewField:86
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/view/_solid.pydocstring
@@ -16230,6 +16234,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_fields.pydocstring
 #: of felupe.field._container.FieldContainer.view:23
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:54
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.project:1
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/view/_field.pydocstring
 #: of felupe.view._field.ViewField:87
@@ -16246,6 +16252,8 @@ msgstr ""
 #: of felupe.field._container.FieldContainer.plot:11
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_fields.pydocstring
 #: of felupe.field._container.FieldContainer.view:25
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:50
 msgid ":py:obj:`felupe.topoints`"
 msgstr ""
 
@@ -16257,6 +16265,8 @@ msgstr ""
 #: of felupe.field._container.FieldContainer.plot:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/field/_fields.pydocstring
 #: of felupe.field._container.FieldContainer.view:26
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:51
 msgid "Shift given values at quadrature-points to mesh-points."
 msgstr ""
 
@@ -30338,8 +30348,8 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
 #: of felupe.quadrature._tetra.Tetrahedron:1
 msgid ""
-"A quadrature scheme suitable for Tetrahedrons of order 1, 2 or 3 on the "
-"interval :math:`[0, 1]`."
+"A quadrature scheme suitable for Tetrahedrons of order 1, 2, 3, 4 or 5 on "
+"the interval :math:`[0, 1]`."
 msgstr ""
 
 #: ../../felupe/docs/felupe/quadrature.rst:29:<autosummary>:1
@@ -30401,13 +30411,13 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
-#: of felupe.quadrature._gauss_legendre.GaussLegendre:16
+#: of felupe.quadrature._gauss_legendre.GaussLegendre:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendreBoundary:15
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:16
+#: of felupe.quadrature._gauss_lobatto.GaussLobatto:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:15
+#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:12
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_scheme.pydocstring
 #: of felupe.quadrature._scheme.Scheme:7
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
@@ -30427,13 +30437,13 @@ msgid "\\int_V f(x) dV \\approx \\sum f(x_q) w_q"
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
-#: of felupe.quadrature._gauss_legendre.GaussLegendre:22
+#: of felupe.quadrature._gauss_legendre.GaussLegendre:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendreBoundary:21
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:22
+#: of felupe.quadrature._gauss_lobatto.GaussLobatto:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:21
+#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:18
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_scheme.pydocstring
 #: of felupe.quadrature._scheme.Scheme:13
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_sphere.pydocstring
@@ -30504,22 +30514,19 @@ msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendre:9
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:9
 msgid ""
 "Permute the quadrature points according to the cell point orderings (default"
-" is True). This is supported for two and three dimensions as well as first "
-"and second order schemes. Otherwise this flag is silently ignored."
+" is True), e.g. as required by :func:`~felupe.topoints`."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
-#: of felupe.quadrature._gauss_legendre.GaussLegendre:18
+#: of felupe.quadrature._gauss_legendre.GaussLegendre:17
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendreBoundary:17
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:18
+#: of felupe.quadrature._gauss_lobatto.GaussLobatto:14
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:17
+#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:14
 msgid "\\int_{-1}^1 f(x) dx \\approx \\sum f(x_q) w_q"
 msgstr ""
 
@@ -30529,9 +30536,14 @@ msgid "Return the inverse quadrature scheme."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
+#: of felupe.quadrature._gauss_legendre.GaussLegendre.inv:3
+msgid ""
+"This method emits a :class:`DeprecationWarning` and will be removed in "
+"13.0.0. It is not used by :func:`~felupe.tools.extrapolate` anymore."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
 #: of felupe.quadrature._gauss_legendre.GaussLegendreBoundary:9
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:9
 msgid ""
 "Permute the quadrature points according to the cell point orderings (default"
 " is True)."
@@ -30547,9 +30559,9 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobatto:28
+#: of felupe.quadrature._gauss_lobatto.GaussLobatto:24
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_lobatto.pydocstring
-#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:27
+#: of felupe.quadrature._gauss_lobatto.GaussLobattoBoundary:24
 msgid ""
 "The quadrature points are not weighted in the plots because the end-points "
 "would be almost invisible for the Gauss-Lobatto quadrature rule."
@@ -30577,7 +30589,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
-#: of felupe.quadrature._tetra.Tetrahedron:57
+#: of felupe.quadrature._tetra.Tetrahedron:61
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
 #: of felupe.quadrature._triangle.Triangle:59
 msgid ""
@@ -30589,7 +30601,17 @@ msgstr ""
 #: of felupe.quadrature._tetra.Tetrahedron:15
 msgid ""
 "with quadrature points :math:`x_q` and corresponding weights :math:`w_q` "
-"[1]_."
+"[1]_, [2]_. A scheme of order :math:`p` integrates all polynomials of degree"
+" :math:`p` exactly. The scheme of order 3 has a negative weight at the "
+"centroid. The scheme of order 5 with 14 points is taken from [2]_. There is "
+"no dedicated scheme of order 4, the scheme of order 5 is used instead."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_tetra.pydocstring
+#: of felupe.quadrature._tetra.Tetrahedron:64
+msgid ""
+"N. Walkington, \"Quadrature on Simplices of Arbitrary Dimension\", Technical"
+" Report, Carnegie Mellon University, 2000."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_triangle.pydocstring
@@ -33658,8 +33680,6 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
-#: of felupe.tools._project.extrapolate:16
-#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.project:22
 msgid ""
 "**Field.values** -- Array of values projected to the mesh-points ``p``."
@@ -33750,6 +33770,57 @@ msgstr ""
 msgid ""
 "A flag to take the cell-means, averaged by the quadrature weights, of the "
 "values (default is False)."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:16
+msgid ""
+"**Field.values** -- Array of values extrapolated to the mesh-points ``p``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:21
+msgid ""
+"The values :math:`\\hat{u}_a` at the points of a cell are the ones whose "
+"interpolation by the shape functions :math:`h_a` matches the values "
+":math:`v_q` at the quadrature points, see Eq. :eq:`extrapolate`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:25
+msgid ""
+"\\sum_a h_a(x_q)\\ \\hat{u}_a = v_q\n"
+"\\quad \\rightarrow \\quad\n"
+"\\hat{u}_a = \\sum_q \\left( \\boldsymbol{H}^+ \\right)_{aq}\\ v_q"
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:32
+msgid ""
+"The matrix :math:`H_{qa} = h_a(x_q)` is the same for all cells and its "
+"pseudo-inverse :math:`\\boldsymbol{H}^+` is the inverse if the number of "
+"quadrature points equals the number of points per cell. Values in the span "
+"of the shape functions are extrapolated exactly. With more quadrature points"
+" than points per cell, the values at the points are a least-squares fit."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:38
+msgid ""
+"With fewer quadrature points than points per cell, the extrapolation is not "
+"unique and a :class:`ValueError` is raised, e.g. for "
+":class:`~felupe.RegionTetra`, :class:`~felupe.RegionTetraMINI` and "
+":class:`~felupe.RegionQuadraticTetra` with their default quadrature schemes."
+" Take the cell-means with ``mean=True``, use :func:`~felupe.project` or a "
+"quadrature scheme with enough points instead, e.g. "
+"``TetrahedronQuadrature(order=5)``."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:45
+msgid ""
+"The extrapolation is local, i.e. cell by cell. In contrast to "
+":func:`~felupe.project`, no global equation system is solved."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_post.pydocstring
