@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FElupe\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 04:22+0000\n"
+"POT-Creation-Date: 2026-12-31 04:32+0000\n"
 "PO-Revision-Date: 2024-05-25 22:51+0000\n"
 "Last-Translator: Tetsuo Koyama <tkoyama010@gmail.com>, 2024\n"
 "Language-Team: Japanese (https://app.transifex.com/tkoyama010/teams/193143/ja/)\n"
@@ -30539,7 +30539,7 @@ msgstr ""
 #: of felupe.quadrature._gauss_legendre.GaussLegendre.inv:3
 msgid ""
 "This method emits a :class:`DeprecationWarning` and will be removed in "
-"13.0.0. It is not used by :func:`~felupe.tools.extrapolate` anymore."
+"13.0.0."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/quadrature/_gauss_legendre.pydocstring
@@ -33797,23 +33797,27 @@ msgstr ""
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
 #: of felupe.tools._project.extrapolate:32
 msgid ""
-"The matrix :math:`H_{qa} = h_a(x_q)` is the same for all cells and its "
-"pseudo-inverse :math:`\\boldsymbol{H}^+` is the inverse if the number of "
-"quadrature points equals the number of points per cell. Values in the span "
-"of the shape functions are extrapolated exactly. With more quadrature points"
-" than points per cell, the values at the points are a least-squares fit."
+"The pseudo-inverse :math:`\\boldsymbol{H}^+` of :math:`H_{qa} = h_a(x_q)` is"
+" the same for all cells. Values in the span of the shape functions are "
+"extrapolated exactly. With more quadrature points than points per cell, the "
+"values are a least-squares fit."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
-#: of felupe.tools._project.extrapolate:38
+#: of felupe.tools._project.extrapolate:37
 msgid ""
-"With fewer quadrature points than points per cell, the extrapolation is not "
-"unique and a :class:`ValueError` is raised, e.g. for "
-":class:`~felupe.RegionTetra`, :class:`~felupe.RegionTetraMINI` and "
-":class:`~felupe.RegionQuadraticTetra` with their default quadrature schemes."
-" Take the cell-means with ``mean=True``, use :func:`~felupe.project` or a "
-"quadrature scheme with enough points instead, e.g. "
-"``TetrahedronQuadrature(order=5)``."
+"With fewer quadrature points than points per cell, the polynomial of the "
+"highest order which is uniquely defined by the quadrature points is "
+"extrapolated, e.g. a linear one for :class:`~felupe.RegionQuadraticTetra`. A"
+" :class:`ValueError` is raised if several quadrature points don't define a "
+"linear polynomial, e.g. for :class:`~felupe.RegionHexahedronBoundary`."
+msgstr ""
+
+#: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
+#: of felupe.tools._project.extrapolate:43
+msgid ""
+"The values at the bubble-points of MINI elements are the amplitudes of the "
+"bubbles."
 msgstr ""
 
 #: ../../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/felupe/tools/_project.pydocstring
